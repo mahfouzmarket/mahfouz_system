@@ -4319,9 +4319,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "2",
       "consumption_in_geitawi_branch": "0.0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "-1",
       "consumption_in_medawar_branch": "0.0",
-      "total_stock": "2",
+      "total_stock": "1",
       "total_consumption": "0.0",
       "VAT": "YES",
       "price_lbp": "525,000",
@@ -4341,13 +4341,13 @@
           "consumption": "0.0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0.0"
         }
       },
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "2",
+      "totalStock": "1",
       "sub": "LAMP",
       "secondary_category": "",
       "category2": "",
@@ -6292,9 +6292,9 @@
       "offers": "",
       "stock_in_geitawi_branch": "2",
       "consumption_in_geitawi_branch": "48",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "14",
-      "total_stock": "54",
+      "total_stock": "53",
       "total_consumption": "62",
       "VAT": "YES",
       "price_lbp": "260,000",
@@ -6310,7 +6310,7 @@
           "consumption": "48"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "14"
         },
         "Nouna": {
@@ -6339,7 +6339,7 @@
       "secondary_category": "",
       "secondary_subcategory": "",
       "secondary_sub_category": "",
-      "totalStock": "54",
+      "totalStock": "53",
       "secondBarcode": "",
       "product_description": "ITALIENNE MORTADELLE 200GR",
       "description": "ITALIENNE MORTADELLE 200GR",
@@ -11497,11 +11497,11 @@
       "category": "CHI TAYIB",
       "sub_category": "Low calorie delight",
       "offers": "0",
-      "stock_in_geitawi_branch": "5",
+      "stock_in_geitawi_branch": "4",
       "consumption_in_geitawi_branch": "1",
       "stock_in_medawar_branch": "4",
       "consumption_in_medawar_branch": "3",
-      "total_stock": "9",
+      "total_stock": "8",
       "total_consumption": "4",
       "VAT": "YES",
       "price_lbp": "80,000",
@@ -11513,7 +11513,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "5",
+          "stock": "4",
           "consumption": "1"
         },
         "Medawar": {
@@ -11529,7 +11529,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "9",
+      "totalStock": "8",
       "cost_ttc": 0.6715500000000001,
       "cost_ht": 0.605,
       "cost_currency": "USD",
@@ -12929,10 +12929,10 @@
       "linked_profile_item_id": "18472",
       "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "CHRISTMAS",
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "-1",
       "branches": {
         "Nouna": {
-          "stock": "1"
+          "stock": "-1"
         },
         "Geitawi": {
           "stock": "0"
@@ -12941,8 +12941,8 @@
           "stock": "0"
         }
       },
-      "total_stock": "1",
-      "totalStock": "1",
+      "total_stock": "-1",
+      "totalStock": "-1",
       "subCategory": "CHRISTMAS",
       "sub": "CHRISTMAS",
       "stock_in_geitawi_branch": "0",
@@ -13539,6 +13539,6 @@
       "subCategory": "TOOLS"
     }
   ],
-  "updatedAt": "2026-11-30T14:05:41.547840Z",
+  "updatedAt": "2026-11-30T14:22:27.701472Z",
   "source": "sql-relay-web"
 }
