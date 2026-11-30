@@ -1446,7 +1446,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "1",
+          "stock": "2",
           "consumption": "0"
         },
         "Medawar": {
@@ -1454,9 +1454,9 @@
           "consumption": "0"
         }
       },
-      "total_stock": "0",
-      "totalStock": "0",
-      "stock_in_nouna_branch": "1",
+      "total_stock": "1",
+      "totalStock": "1",
+      "stock_in_nouna_branch": "2",
       "consumption_in_geitawi_branch": "0",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
@@ -1543,7 +1543,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "1",
+      "total_stock": "2",
       "total_consumption": "0",
       "vat": "no",
       "price_lbp": "230,000",
@@ -1570,11 +1570,11 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "1"
+          "stock": "2"
         }
       },
-      "totalStock": "1",
-      "stock_in_nouna_branch": "1",
+      "totalStock": "2",
+      "stock_in_nouna_branch": "2",
       "barcode2": "",
       "arabic_name": "",
       "name_ar": "",
@@ -5465,10 +5465,10 @@
       "linked_profile_item_id": "90114",
       "linked_profile_category": "SABLE AND PETIT FOUR",
       "linked_profile_sub_category": "SABLE AND PETIT FOUR",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "-1",
       "branches": {
         "Nouna": {
-          "stock": "0"
+          "stock": "-1"
         },
         "Firas": {
           "stock": "0"
@@ -5480,8 +5480,8 @@
           "stock": "0"
         }
       },
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "-1",
+      "totalStock": "-1",
       "stock_in_firas_branch": "0",
       "stock_in_medawar_branch": "0",
       "stock_in_geitawi_branch": "0",
@@ -6601,7 +6601,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "8",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "1",
+      "total_stock": "5",
       "total_consumption": "8",
       "vat": "no",
       "price_lbp": "180,000",
@@ -6626,7 +6626,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "1",
+          "stock": "5",
           "consumption": "0"
         },
         "Firas": {
@@ -6651,7 +6651,7 @@
       "product_setup_saved_at_utc": "2026-05-20T13:43:19.201207Z",
       "description": "Donuts Cup",
       "expiryDays": 5,
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "5",
       "consumption_in_nouna_branch": "0",
       "cost_ttc": "1.7000",
       "cost_currency": "USD",
@@ -6661,7 +6661,7 @@
       "costHtUsd": 1.7,
       "cost_ht_usd": 1.7,
       "costTtcUsd": 1.7,
-      "totalStock": "1",
+      "totalStock": "5",
       "stock_in_firas_branch": "0",
       "secondBarcode": "",
       "priceLbp": 180000,
@@ -7153,9 +7153,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "308",
       "consumption_in_geitawi_branch": "1043",
-      "stock_in_medawar_branch": "5928",
+      "stock_in_medawar_branch": "5927",
       "consumption_in_medawar_branch": "2270",
-      "total_stock": "6238",
+      "total_stock": "6237",
       "total_consumption": "3313",
       "VAT": "YES",
       "price_lbp": "30,000",
@@ -7171,7 +7171,7 @@
           "consumption": "1043"
         },
         "Medawar": {
-          "stock": "5928",
+          "stock": "5927",
           "consumption": "2270"
         },
         "Nouna": {
@@ -7189,7 +7189,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "6238",
+      "totalStock": "6237",
       "secondBarcode": "",
       "product_description": "TANNOURINE WATER 0.5",
       "description": "TANNOURINE WATER 0.5",
@@ -11133,7 +11133,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "1",
+      "total_stock": "3",
       "total_consumption": "0",
       "vat": "no",
       "price_lbp": "280,000",
@@ -11160,10 +11160,10 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "1"
+          "stock": "3"
         }
       },
-      "totalStock": "1",
+      "totalStock": "3",
       "barcode2": "",
       "arabic_name": "",
       "name_ar": "",
@@ -11184,7 +11184,7 @@
       "cost_ttc_usd": 3.111111111111111,
       "cost_currency": "USD",
       "cost_vat_included": false,
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "3",
       "subcategory": "DONUTS",
       "subCategory": "DONUTS",
       "sub": "DONUTS"
@@ -11669,6 +11669,6 @@
       "subCategory": "EASTER"
     }
   ],
-  "updatedAt": "2026-11-30T10:24:00.940425Z",
+  "updatedAt": "2026-11-30T10:32:02.209359Z",
   "source": "sql-relay-web"
 }
