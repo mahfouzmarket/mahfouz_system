@@ -24653,11 +24653,11 @@
       "linked_profile_item_id": "",
       "linked_profile_category": "",
       "linked_profile_sub_category": "",
-      "stock_in_medawar_branch": "47",
+      "stock_in_medawar_branch": "45",
       "stock_in_geitawi_branch": "16",
       "consumption_in_medawar_branch": "222",
       "consumption_in_geitawi_branch": "87",
-      "total_stock": "63",
+      "total_stock": "61",
       "total_consumption": "309",
       "branches": {
         "Geitawi": {
@@ -24665,7 +24665,7 @@
           "consumption": "87"
         },
         "Medawar": {
-          "stock": "47",
+          "stock": "45",
           "consumption": "222"
         }
       },
@@ -24683,7 +24683,7 @@
       "new_items": "x",
       "subcategory": "instant coffee",
       "vat": "yes",
-      "totalStock": "63",
+      "totalStock": "61",
       "cost_ttc": "0.1868",
       "cost_currency": "USD",
       "cost_vat_included": true,
@@ -24710,12 +24710,12 @@
     {
       "id": "21909",
       "name": "KLIM MILK POWDER POUCH 2 KG",
-      "category": "FOOD",
-      "sub": "MILK",
-      "sub_category": "MILK",
+      "category": "VEGETABLES AND FRUITS",
+      "sub": "VEGETABLES",
+      "sub_category": "VEGETABLES",
       "supplier": "VEGETABLES AND FRUITS",
       "unit": "kg",
-      "barcode": "",
+      "barcode": "7100035",
       "barcode2": "",
       "barcodes": "",
       "price_usd": "3.33",
@@ -24729,9 +24729,9 @@
       "linked_profile_category": "",
       "linked_profile_sub_category": "",
       "cost": "0.89",
-      "Product Description": "KLIM MILK POWDER POUCH 2 KG",
+      "Product Description": "FOUL AKHDAR",
       "SUPPLIERS": "VEGETABLES AND FRUITS",
-      "subcategory": "MILK",
+      "subcategory": "VEGETABLES",
       "vat": "no",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
@@ -24761,22 +24761,27 @@
       "expiry_days": "0",
       "non_stockable": false,
       "nonStockable": false,
-      "cost_ht": 0.888888888888889,
+      "cost_ht": "0.8889",
       "totalStock": "0",
-      "scale_item_enabled": false,
-      "scaleItemEnabled": false,
-      "scale_code": "",
-      "scaleCode": "",
-      "scale_plu": 0,
-      "scalePlu": 0,
-      "cost_ttc": 0.888888888888889,
+      "scale_item_enabled": true,
+      "scaleItemEnabled": true,
+      "scale_code": "7100035",
+      "scaleCode": "7100035",
+      "cost_ttc": "0.8889",
       "cost_currency": "USD",
-      "cost_vat_included": 0,
+      "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1776662152746",
       "latest_purchase_cost_date": "2026-04-20",
       "supplier_cost_currency": "LBP",
       "lbp_tag_usd_cost_repair": "2026-11-14",
-      "subCategory": "MILK"
+      "costTtcUsd": 0.8888888888888888,
+      "costHtUsd": 0.8888888888888888,
+      "cost_ht_usd": 0.8888888888888888,
+      "cost_ttc_usd": 0.8888888888888888,
+      "secondBarcode": "",
+      "second_barcode": "",
+      "barcode_2": "",
+      "subCategory": "VEGETABLES"
     },
     {
       "id": "21911",
@@ -28244,6 +28249,6 @@
       "cost_vat_included": false
     }
   ],
-  "updatedAt": "2026-11-30T09:37:24.032656Z",
+  "updatedAt": "2026-11-30T10:44:39.129408Z",
   "source": "sql-relay-web"
 }
