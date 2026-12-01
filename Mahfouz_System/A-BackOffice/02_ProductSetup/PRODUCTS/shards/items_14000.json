@@ -4867,11 +4867,11 @@
       "category": "FOOD",
       "sub_category": "FROZEN FOOD",
       "offers": "0",
-      "stock_in_geitawi_branch": "1",
+      "stock_in_geitawi_branch": "5",
       "consumption_in_geitawi_branch": "8",
-      "stock_in_medawar_branch": "2",
+      "stock_in_medawar_branch": "10",
       "consumption_in_medawar_branch": "6",
-      "total_stock": "3",
+      "total_stock": "15",
       "total_consumption": "14",
       "VAT": "YES",
       "price_lbp": "325,000",
@@ -4883,11 +4883,11 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "1",
+          "stock": "5",
           "consumption": "8"
         },
         "Medawar": {
-          "stock": "2",
+          "stock": "10",
           "consumption": "6"
         }
       },
@@ -4897,9 +4897,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "3",
-      "cost_ttc": "3.3504",
-      "cost_ht": "3.0183",
+      "totalStock": "15",
+      "cost_ttc": 3.35035,
+      "cost_ht": 3.018333333333333,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1781678831569",
@@ -6157,11 +6157,11 @@
       "category": "CIGARETTES",
       "sub_category": "CIGARETTES",
       "offers": "0",
-      "stock_in_geitawi_branch": "35",
+      "stock_in_geitawi_branch": "34",
       "consumption_in_geitawi_branch": "297",
       "stock_in_medawar_branch": "57",
       "consumption_in_medawar_branch": "231",
-      "total_stock": "92",
+      "total_stock": "91",
       "total_consumption": "528",
       "VAT": "NO",
       "price_lbp": "135,000",
@@ -6173,7 +6173,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "35",
+          "stock": "34",
           "consumption": "297"
         },
         "Medawar": {
@@ -6196,7 +6196,7 @@
       "linked_profile_sub_category": "",
       "product_setup_save_token": "PS-SAVE-14364-1778924724892851",
       "product_setup_saved_at_utc": "2026-05-16T09:45:24.892851Z",
-      "totalStock": "92",
+      "totalStock": "91",
       "priceLbp": 120000.0,
       "priceUsd": 1.3333333333333333,
       "arabic_name": "",
@@ -8556,6 +8556,6 @@
       "sub": "TRASH BAGS"
     }
   ],
-  "updatedAt": "2026-12-01T09:37:39.006435Z",
+  "updatedAt": "2026-12-01T09:45:54.761016Z",
   "source": "sql-relay-web"
 }
