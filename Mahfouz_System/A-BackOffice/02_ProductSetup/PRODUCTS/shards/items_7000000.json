@@ -7410,8 +7410,8 @@
       "supplier": "NOUNA'S FOOD",
       "unit": "EACH",
       "category": "NOUNA'S FOOD",
-      "sub_category": "CHOCOLATE AND DRAGEE",
-      "subcategory": "CHOCOLATE AND DRAGEE",
+      "sub_category": "CHRISTMAS",
+      "subcategory": "CHRISTMAS",
       "price_lbp": "2,520,000",
       "priceLbp": 2520000,
       "price_usd": "28.00",
@@ -7430,7 +7430,7 @@
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "7000179",
       "linked_profile_category": "NOUNA'S FOOD",
-      "linked_profile_sub_category": "CHOCOLATE AND DRAGEE",
+      "linked_profile_sub_category": "CHRISTMAS",
       "stock_in_nouna_branch": "1",
       "branches": {
         "Nouna": {
@@ -7445,8 +7445,20 @@
       },
       "total_stock": "1",
       "totalStock": "1",
-      "subCategory": "CHOCOLATE AND DRAGEE",
-      "sub": "CHOCOLATE AND DRAGEE",
+      "toters": {
+        "enabled": true,
+        "priceMultiplier": 1.0,
+        "priceUsd": 28.0,
+        "originalPriceLbpAtUpdate": 2520000,
+        "fxAtUpdate": 90000.0,
+        "order": 120,
+        "category": "CHRISTMAS",
+        "addOns": "None",
+        "sourceTemplateName": "",
+        "updatedAtUtc": "2026-12-01T19:14:56.599719Z"
+      },
+      "subCategory": "CHRISTMAS",
+      "sub": "CHRISTMAS",
       "stock_in_geitawi_branch": "0",
       "stock_in_medawar_branch": "0"
     },
@@ -7693,6 +7705,6 @@
       "stock_in_medawar_branch": "0"
     }
   ],
-  "updatedAt": "2026-12-01T16:18:13.186514Z",
+  "updatedAt": "2026-12-01T19:15:29.855246Z",
   "source": "sql-relay-web"
 }
