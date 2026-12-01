@@ -1509,9 +1509,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "226",
       "consumption_in_geitawi_branch": "1439",
-      "stock_in_medawar_branch": "261",
+      "stock_in_medawar_branch": "260",
       "consumption_in_medawar_branch": "1844",
-      "total_stock": "487",
+      "total_stock": "486",
       "total_consumption": "3283",
       "VAT": "NO",
       "price_lbp": "80,000",
@@ -1527,7 +1527,7 @@
           "consumption": "1439"
         },
         "Medawar": {
-          "stock": "261",
+          "stock": "260",
           "consumption": "1844"
         }
       },
@@ -1546,7 +1546,7 @@
       "vat": "no",
       "product_setup_save_token": "PS-SAVE-12701-1778933772132179",
       "product_setup_saved_at_utc": "2026-05-16T12:16:12.132179Z",
-      "totalStock": "487",
+      "totalStock": "486",
       "priceLbp": 80000.0,
       "priceUsd": 0.8888888888888888,
       "arabic_name": "",
@@ -3931,9 +3931,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "5",
       "consumption_in_geitawi_branch": "30",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "240",
       "consumption_in_medawar_branch": "213",
-      "total_stock": "5",
+      "total_stock": "245",
       "total_consumption": "243",
       "VAT": "YES",
       "price_lbp": "60,000",
@@ -3949,7 +3949,7 @@
           "consumption": "30"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "240",
           "consumption": "213"
         }
       },
@@ -3959,7 +3959,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "5",
+      "totalStock": "245",
       "cost_ttc": 0.4625000000000001,
       "cost_ht": 0.4166666666666667,
       "cost_currency": "USD",
@@ -3969,6 +3969,8 @@
       "costHtUsd": 0.4166666666666667,
       "cost_ht_usd": 0.4166666666666667,
       "costTtcUsd": 0.4625000000000001,
+      "cost_ttc_usd": 0.4625000000000001,
+      "supplier_cost_currency": "USD",
       "subCategory": "ENERGY DRINK",
       "sub": "ENERGY DRINK"
     },
@@ -4844,14 +4846,14 @@
       "offers": "0",
       "stock_in_geitawi_branch": "21",
       "consumption_in_geitawi_branch": "77",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "240",
       "consumption_in_medawar_branch": "199",
-      "total_stock": "21",
+      "total_stock": "261",
       "total_consumption": "276",
       "VAT": "YES",
       "price_lbp": "85,000",
       "price_usd": "0.94",
-      "cost": "0.58",
+      "cost": "0.65",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID12896.jpg",
       "new_items": "",
       "manual": "",
@@ -4862,7 +4864,7 @@
           "consumption": "77"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "240",
           "consumption": "199"
         }
       },
@@ -4872,17 +4874,18 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "21",
-      "cost_ttc": 0.6419776119402985,
-      "cost_ht": 0.5783582089552238,
+      "totalStock": "261",
+      "cost_ttc": 0.7168750000000002,
+      "cost_ht": 0.6458333333333334,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782373314869",
       "latest_purchase_cost_date": "2026-06-25",
-      "costHtUsd": 0.5783582089552238,
-      "cost_ht_usd": 0.5783582089552238,
-      "costTtcUsd": 0.6419776119402985,
-      "cost_ttc_usd": 0.6419776119402985,
+      "costHtUsd": 0.6458333333333334,
+      "cost_ht_usd": 0.6458333333333334,
+      "costTtcUsd": 0.7168750000000002,
+      "cost_ttc_usd": 0.7168750000000002,
+      "supplier_cost_currency": "USD",
       "subCategory": "ENERGY DRINK",
       "sub": "ENERGY DRINK"
     },
@@ -5823,9 +5826,9 @@
       "offers": "-",
       "stock_in_geitawi_branch": "30",
       "consumption_in_geitawi_branch": "177",
-      "stock_in_medawar_branch": "466",
+      "stock_in_medawar_branch": "465",
       "consumption_in_medawar_branch": "250",
-      "total_stock": "496",
+      "total_stock": "495",
       "total_consumption": "427",
       "VAT": "YES",
       "price_lbp": "230,000",
@@ -5842,7 +5845,7 @@
           "consumption": "177"
         },
         "Medawar": {
-          "stock": "466",
+          "stock": "465",
           "consumption": "250"
         },
         "The Daily Market": {
@@ -5880,7 +5883,7 @@
       "bulk_link_repair_source": "mahfouz_market_products_bulk_download_1",
       "stock_in_the_daily_market_branch": "0",
       "consumption_in_the_daily_market_branch": "0",
-      "totalStock": "496",
+      "totalStock": "495",
       "isBulk": true,
       "ignoreStock": true,
       "bulkParentId": 90151,
@@ -6301,6 +6304,6 @@
       "sub": "SHISHA STUFF"
     }
   ],
-  "updatedAt": "2026-12-01T10:16:23.756410Z",
+  "updatedAt": "2026-12-01T10:18:18.425565Z",
   "source": "sql-relay-web"
 }
