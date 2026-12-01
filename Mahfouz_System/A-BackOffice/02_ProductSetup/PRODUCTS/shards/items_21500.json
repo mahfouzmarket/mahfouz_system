@@ -11938,7 +11938,7 @@
       "vat": "yes",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "-1",
+      "stock_in_medawar_branch": "5",
       "consumption_in_medawar_branch": "46",
       "branches": {
         "Geitawi": {
@@ -11946,11 +11946,11 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "-1",
+          "stock": "5",
           "consumption": "46"
         }
       },
-      "total_stock": "-1",
+      "total_stock": "5",
       "total_consumption": "46",
       "secondary_category": "",
       "secondary_subcategory": "",
@@ -11958,9 +11958,9 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "totalStock": "-1",
-      "cost_ttc": "2.2755",
-      "cost_ht": "2.0500",
+      "totalStock": "5",
+      "cost_ttc": 2.2755000000000005,
+      "cost_ht": 2.0500000000000003,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782485034104",
@@ -13901,7 +13901,7 @@
       "vat": "no",
       "stock_in_geitawi_branch": "0.0",
       "consumption_in_geitawi_branch": "0.0",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "4",
       "consumption_in_medawar_branch": "37",
       "branches": {
         "Geitawi": {
@@ -13909,11 +13909,11 @@
           "consumption": "0.0"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "4",
           "consumption": "37"
         }
       },
-      "total_stock": "1",
+      "total_stock": "4",
       "total_consumption": "37",
       "secondary_category": "",
       "secondary_subcategory": "",
@@ -13921,17 +13921,17 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "totalStock": "1",
-      "cost_ttc": "2.0500",
-      "cost_ht": "2.0500",
+      "totalStock": "4",
+      "cost_ttc": 2.2755000000000005,
+      "cost_ht": 2.0500000000000003,
       "cost_currency": "USD",
-      "cost_vat_included": false,
+      "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782485034104",
       "latest_purchase_cost_date": "2026-06-26",
       "costHtUsd": 2.0500000000000003,
       "cost_ht_usd": 2.0500000000000003,
-      "costTtcUsd": 2.0500000000000003,
-      "cost_ttc_usd": 2.0500000000000003,
+      "costTtcUsd": 2.2755000000000005,
+      "cost_ttc_usd": 2.2755000000000005,
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -16045,14 +16045,14 @@
       "linked_profile_item_id": "",
       "linked_profile_category": "",
       "linked_profile_sub_category": "",
-      "cost": "1.51",
+      "cost": "2.27",
       "Product Description": "TAANAYEL GREEK YOGURT DRINK PLAIN 330 ML",
       "SUPPLIERS": "F AND B TRADING SAL TAANAYEL",
       "subcategory": "YOGURT",
       "vat": "yes",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "3",
       "consumption_in_medawar_branch": "16",
       "branches": {
         "Geitawi": {
@@ -16060,11 +16060,11 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "3",
           "consumption": "16"
         }
       },
-      "total_stock": "0",
+      "total_stock": "3",
       "total_consumption": "16",
       "secondary_category": "",
       "secondary_subcategory": "",
@@ -16072,16 +16072,16 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "totalStock": "0",
-      "cost_ttc": "1.6798",
-      "cost_ht": "1.5133",
+      "totalStock": "3",
+      "cost_ttc": 2.27,
+      "cost_ht": 2.27,
       "cost_currency": "USD",
-      "cost_vat_included": true,
+      "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1781670476989",
       "latest_purchase_cost_date": "2026-06-17",
-      "costHtUsd": 1.5133333333333334,
-      "cost_ht_usd": 1.5133333333333334,
-      "costTtcUsd": 1.6798000000000002,
+      "costHtUsd": 2.27,
+      "cost_ht_usd": 2.27,
+      "costTtcUsd": 2.27,
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -16092,10 +16092,11 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "cost_ttc_usd": 1.6798000000000002,
+      "cost_ttc_usd": 2.27,
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID21761.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID21761.jpg",
       "image_updated_at_utc": "2026-11-18T04:22:17.273106Z",
+      "supplier_cost_currency": "USD",
       "subCategory": "YOGURT"
     },
     {
@@ -28173,6 +28174,6 @@
       "cost_vat_included": false
     }
   ],
-  "updatedAt": "2026-12-01T06:09:31.231741Z",
+  "updatedAt": "2026-12-01T06:41:43.567072Z",
   "source": "sql-relay-web"
 }
