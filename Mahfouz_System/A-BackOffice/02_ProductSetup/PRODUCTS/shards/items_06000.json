@@ -1997,9 +1997,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "4",
       "consumption_in_geitawi_branch": "8",
-      "stock_in_medawar_branch": "-1",
+      "stock_in_medawar_branch": "23",
       "consumption_in_medawar_branch": "4",
-      "total_stock": "3",
+      "total_stock": "27",
       "total_consumption": "12",
       "VAT": "NO",
       "price_lbp": "125,000",
@@ -2015,7 +2015,7 @@
           "consumption": "8"
         },
         "Medawar": {
-          "stock": "-1",
+          "stock": "23",
           "consumption": "4"
         }
       },
@@ -2025,9 +2025,9 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "3",
-      "cost_ttc": "1.1667",
-      "cost_ht": "1.1667",
+      "totalStock": "27",
+      "cost_ttc": 1.1666666666666667,
+      "cost_ht": 1.1666666666666667,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1781684683323",
@@ -2046,6 +2046,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "PASTA & INDOMI",
       "sub": "PASTA & INDOMI"
     },
@@ -2253,9 +2254,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "8",
       "consumption_in_geitawi_branch": "263",
-      "stock_in_medawar_branch": "66",
+      "stock_in_medawar_branch": "226",
       "consumption_in_medawar_branch": "190",
-      "total_stock": "74",
+      "total_stock": "234",
       "total_consumption": "453",
       "VAT": "YES",
       "price_lbp": "35,000",
@@ -2271,7 +2272,7 @@
           "consumption": "263"
         },
         "Medawar": {
-          "stock": "66",
+          "stock": "226",
           "consumption": "190"
         }
       },
@@ -2281,9 +2282,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "74",
-      "cost_ttc": "0.2359",
-      "cost_ht": "0.2125",
+      "totalStock": "234",
+      "cost_ttc": 0.235875,
+      "cost_ht": 0.2125,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-ENTRY-2026-05-05-MEDAWAR-14384",
@@ -2898,6 +2899,6 @@
       "sub": "cans & jams"
     }
   ],
-  "updatedAt": "2026-12-01T11:21:20.926416Z",
+  "updatedAt": "2026-12-01T11:42:15.213837Z",
   "source": "sql-relay-web"
 }
