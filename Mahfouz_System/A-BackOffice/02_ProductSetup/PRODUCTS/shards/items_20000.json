@@ -4793,11 +4793,11 @@
       "category": "BEVERAGES",
       "sub_category": "SPARKLING WATER",
       "offers": "0",
-      "stock_in_geitawi_branch": "3",
+      "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "9",
       "stock_in_medawar_branch": "47",
       "consumption_in_medawar_branch": "6",
-      "total_stock": "50",
+      "total_stock": "47",
       "total_consumption": "15",
       "VAT": "YES",
       "price_lbp": "140,000",
@@ -4809,7 +4809,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "3",
+          "stock": "0",
           "consumption": "9"
         },
         "Medawar": {
@@ -4823,7 +4823,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "50",
+      "totalStock": "47",
       "cost_ttc": 1.123875,
       "cost_ht": 1.0125,
       "cost_currency": "USD",
@@ -15078,9 +15078,9 @@
       "category": "FOOD",
       "sub_category": "POPCORN",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "10",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "20",
+      "stock_in_medawar_branch": "10",
       "consumption_in_medawar_branch": "0",
       "total_stock": "20",
       "total_consumption": "0",
@@ -15098,11 +15098,11 @@
       "vat": "no",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "10",
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "20",
+          "stock": "10",
           "consumption": "0"
         }
       },
@@ -15195,9 +15195,9 @@
       "category": "ALCOHOL 18+ (RESTRICTED)",
       "sub_category": "Beer",
       "offers": "0",
-      "stock_in_geitawi_branch": "6",
+      "stock_in_geitawi_branch": "18",
       "consumption_in_geitawi_branch": "8",
-      "stock_in_medawar_branch": "24",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "8",
       "total_stock": "30",
       "total_consumption": "16",
@@ -15211,11 +15211,11 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "6",
+          "stock": "18",
           "consumption": "8"
         },
         "Medawar": {
-          "stock": "24",
+          "stock": "12",
           "consumption": "8"
         }
       },
@@ -17247,7 +17247,7 @@
       "consumption_in_geitawi_branch": "5",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "1",
-      "total_stock": "0",
+      "total_stock": "1",
       "total_consumption": "6",
       "VAT": "NO",
       "price_lbp": "550,000",
@@ -17267,7 +17267,7 @@
           "consumption": "1"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "0"
         },
         "Firas": {
@@ -17288,8 +17288,8 @@
       "supplier": "NOUNA'S FOOD",
       "subcategory": "SALAD",
       "vat": "no",
-      "totalStock": "0",
-      "stock_in_nouna_branch": "0",
+      "totalStock": "1",
+      "stock_in_nouna_branch": "1",
       "secondBarcode": "",
       "product_description": "HALLOUM SALAD",
       "description": "HALLOUM SALAD",
@@ -30101,6 +30101,6 @@
       "sub": "FROZEN FOOD"
     }
   ],
-  "updatedAt": "2026-12-01T10:29:51.535346Z",
+  "updatedAt": "2026-12-01T10:38:10.233955Z",
   "source": "sql-relay-web"
 }
