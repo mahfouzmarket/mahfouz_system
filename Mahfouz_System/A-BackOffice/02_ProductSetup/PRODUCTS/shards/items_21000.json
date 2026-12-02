@@ -12294,7 +12294,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "SALAD",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "6",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "1",
@@ -12310,7 +12310,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "6"
         },
         "Medawar": {
@@ -12318,7 +12318,7 @@
           "consumption": "1"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -12340,7 +12340,7 @@
       "subcategory": "SALAD",
       "vat": "no",
       "totalStock": "0",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "-1",
       "secondBarcode": "",
       "product_description": "CHICKEN SALAD",
       "description": "CHICKEN SALAD",
@@ -31236,6 +31236,6 @@
       "subCategory": "cake"
     }
   ],
-  "updatedAt": "2026-12-02T16:07:16.967306Z",
+  "updatedAt": "2026-12-02T16:34:43.824215Z",
   "source": "sql-relay-web"
 }
