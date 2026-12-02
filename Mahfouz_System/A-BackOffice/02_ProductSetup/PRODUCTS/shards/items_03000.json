@@ -489,9 +489,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "6",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "8",
       "consumption_in_medawar_branch": "10",
-      "total_stock": "0",
+      "total_stock": "8",
       "total_consumption": "16",
       "VAT": "NO",
       "price_lbp": "385,000",
@@ -507,14 +507,14 @@
           "consumption": "6"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "8",
           "consumption": "10"
         }
       },
       "barcode2": "",
       "barcodes": "",
       "expiry_days": "0",
-      "cost_ht": "3.4400",
+      "cost_ht": 3.44,
       "linked_profile_enabled": false,
       "linked_profile_repo_root": "",
       "linked_profile_item_id": "",
@@ -524,8 +524,8 @@
       "supplier": "ARLA KALLASSI FOODS LB SAL",
       "subcategory": "FROZEN FOOD",
       "vat": "no",
-      "totalStock": "0",
-      "cost_ttc": "3.4400",
+      "totalStock": "8",
+      "cost_ttc": 3.44,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1781068153163",
@@ -543,6 +543,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "FROZEN FOOD",
       "sub": "FROZEN FOOD"
     },
@@ -1947,6 +1948,6 @@
       "sub": "Wafers"
     }
   ],
-  "updatedAt": "2026-12-02T05:48:38.437540Z",
+  "updatedAt": "2026-12-02T06:02:15.103836Z",
   "source": "sql-relay-web"
 }
