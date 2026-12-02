@@ -3583,9 +3583,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "12",
       "consumption_in_geitawi_branch": "166",
-      "stock_in_medawar_branch": "128",
+      "stock_in_medawar_branch": "752",
       "consumption_in_medawar_branch": "260",
-      "total_stock": "140",
+      "total_stock": "764",
       "total_consumption": "426",
       "VAT": "YES",
       "price_lbp": "100,000",
@@ -3601,7 +3601,7 @@
           "consumption": "166"
         },
         "Medawar": {
-          "stock": "128",
+          "stock": "752",
           "consumption": "260"
         }
       },
@@ -3611,9 +3611,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "140",
-      "cost_ttc": "0.8432",
-      "cost_ht": "0.7596",
+      "totalStock": "764",
+      "cost_ttc": 0.843173076923077,
+      "cost_ht": 0.7596153846153846,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1781854781579",
@@ -3632,6 +3632,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "Beer",
       "sub": "Beer"
     },
@@ -4432,19 +4433,19 @@
       "unit": "EACH",
       "VAT": "YES",
       "vat": "yes",
-      "price_lbp": "110,000",
-      "cost": "0.85",
-      "total_stock": "0",
+      "price_lbp": "120,000",
+      "cost": "0.92",
+      "total_stock": "48",
       "total_consumption": "15",
       "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "48",
       "branches": {
         "Geitawi": {
           "stock": "0",
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "48",
           "consumption": "15"
         },
         "geitawi": {
@@ -4489,12 +4490,12 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "cost_ht": "0.8500",
+      "cost_ht": 0.9199999999999999,
       "costUsd": 0.83,
-      "cost_ht_usd": 0.85,
+      "cost_ht_usd": 0.9199999999999999,
       "cost_formula": "sale_price_usd_div_1.2",
       "cost_formula_applied_at_utc": "2026-05-13T07:29:23.147369Z",
-      "price_usd": "1.22",
+      "price_usd": "1.33",
       "expiry_days": "0",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID426.jpg",
       "linked_profile_enabled": false,
@@ -4505,14 +4506,14 @@
       "product_setup_save_token": "PS-SAVE-426-1779172915569183",
       "product_setup_saved_at_utc": "2026-05-19T06:41:55.569183Z",
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID426.jpg",
-      "totalStock": "0",
-      "cost_ttc": "0.9435",
+      "totalStock": "48",
+      "cost_ttc": 1.0212,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1781854781579",
       "latest_purchase_cost_date": "2026-06-19",
-      "costHtUsd": 0.85,
-      "costTtcUsd": 0.9435,
+      "costHtUsd": 0.9199999999999999,
+      "costTtcUsd": 1.0212,
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -4522,7 +4523,8 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "cost_ttc_usd": 0.9435
+      "cost_ttc_usd": 1.0212,
+      "supplier_cost_currency": "USD"
     },
     {
       "id": "430",
@@ -5374,6 +5376,6 @@
       "sub": "instant coffee"
     }
   ],
-  "updatedAt": "2026-12-02T06:31:01.415698Z",
+  "updatedAt": "2026-12-02T06:40:40.969676Z",
   "source": "sql-relay-web"
 }
