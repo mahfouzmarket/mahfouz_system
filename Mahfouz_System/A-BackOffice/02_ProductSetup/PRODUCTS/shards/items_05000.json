@@ -1685,9 +1685,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "6",
       "consumption_in_geitawi_branch": "5",
-      "stock_in_medawar_branch": "2",
+      "stock_in_medawar_branch": "14",
       "consumption_in_medawar_branch": "9",
-      "total_stock": "8",
+      "total_stock": "20",
       "total_consumption": "14",
       "VAT": "NO",
       "price_lbp": "215,000",
@@ -1703,7 +1703,7 @@
           "consumption": "5"
         },
         "Medawar": {
-          "stock": "2",
+          "stock": "14",
           "consumption": "9"
         }
       },
@@ -1711,7 +1711,7 @@
       "supplier": "ARLA KALLASSI FOODS LB SAL",
       "subcategory": "PROCESSED CHEESE",
       "vat": "no",
-      "totalStock": "8",
+      "totalStock": "20",
       "cost_ttc": 1.92,
       "cost_ht": 1.92,
       "cost_currency": "USD",
@@ -1734,6 +1734,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 1.92,
+      "supplier_cost_currency": "USD",
       "subCategory": "PROCESSED CHEESE",
       "sub": "PROCESSED CHEESE"
     },
@@ -1876,9 +1877,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "24",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "40",
       "consumption_in_medawar_branch": "28",
-      "total_stock": "0",
+      "total_stock": "40",
       "total_consumption": "52",
       "VAT": "NO",
       "price_lbp": "290,000",
@@ -1894,7 +1895,7 @@
           "consumption": "24"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "40",
           "consumption": "28"
         }
       },
@@ -1904,9 +1905,9 @@
       "vat": "no",
       "barcode2": "5740900402621",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "2.5600",
-      "cost_ht": "2.5600",
+      "totalStock": "40",
+      "cost_ttc": 2.56,
+      "cost_ht": 2.56,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1779950187282",
@@ -1925,6 +1926,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 2.56,
+      "supplier_cost_currency": "USD",
       "subCategory": "BUTTER",
       "sub": "BUTTER"
     },
@@ -2265,6 +2267,6 @@
       "sub": "EGGS"
     }
   ],
-  "updatedAt": "2026-12-02T05:31:03.939407Z",
+  "updatedAt": "2026-12-02T06:02:15.103836Z",
   "source": "sql-relay-web"
 }
