@@ -2906,9 +2906,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "5",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "20",
       "consumption_in_medawar_branch": "4",
-      "total_stock": "0",
+      "total_stock": "20",
       "total_consumption": "9",
       "VAT": "YES",
       "price_lbp": "270,000",
@@ -2924,7 +2924,7 @@
           "consumption": "5"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "20",
           "consumption": "4"
         }
       },
@@ -2934,9 +2934,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "2.3865",
-      "cost_ht": "2.1500",
+      "totalStock": "20",
+      "cost_ttc": 2.3865000000000003,
+      "cost_ht": 2.15,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1779694400284",
@@ -2963,6 +2963,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "instant coffee"
     },
     {
@@ -8416,6 +8417,6 @@
       "subCategory": "sweets"
     }
   ],
-  "updatedAt": "2026-12-03T09:25:39.747668Z",
+  "updatedAt": "2026-12-03T09:45:05.766380Z",
   "source": "sql-relay-web"
 }
