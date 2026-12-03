@@ -5641,9 +5641,9 @@
       "id": "20595",
       "barcode": "2709138",
       "barcodes": "",
-      "Product Description": "CHRISTMAS LOLLIPOP",
-      "product_description": "CHRISTMAS LOLLIPOP",
-      "description": "CHRISTMAS LOLLIPOP",
+      "Product Description": "CHRISTMAS LOLLIPOP \n( 1 PC RANDOM )",
+      "product_description": "CHRISTMAS LOLLIPOP \n( 1 PC RANDOM )",
+      "description": "CHRISTMAS LOLLIPOP \n( 1 PC RANDOM )",
       "brand": "",
       "supplier": "NOUNA'S FOOD",
       "SUPPLIERS": "NOUNA'S FOOD",
@@ -5740,7 +5740,19 @@
       "linked_profile_item_id": "20595",
       "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "CHRISTMAS",
-      "stock_in_nouna_branch": "24"
+      "stock_in_nouna_branch": "24",
+      "toters": {
+        "enabled": true,
+        "priceMultiplier": 1.008,
+        "priceUsd": 0.56,
+        "originalPriceLbpAtUpdate": 50000,
+        "fxAtUpdate": 90000.0,
+        "order": 127,
+        "category": "CHRISTMAS",
+        "addOns": "None",
+        "sourceTemplateName": "",
+        "updatedAtUtc": "2026-12-03T06:11:09.257714Z"
+      }
     },
     {
       "id": "20596",
@@ -17306,9 +17318,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "32",
       "consumption_in_geitawi_branch": "4",
-      "stock_in_medawar_branch": "11",
+      "stock_in_medawar_branch": "10",
       "consumption_in_medawar_branch": "3",
-      "total_stock": "43",
+      "total_stock": "42",
       "total_consumption": "7",
       "VAT": "YES",
       "price_lbp": "75,000",
@@ -17328,13 +17340,13 @@
           "consumption": "4"
         },
         "Medawar": {
-          "stock": "11",
+          "stock": "10",
           "consumption": "3"
         }
       },
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "43",
+      "totalStock": "42",
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20767.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20767.jpg",
       "image_updated_at_utc": "2026-11-28T11:52:38.212802Z",
@@ -31562,6 +31574,6 @@
       "sub": "DAIRY PRODUCTS"
     }
   ],
-  "updatedAt": "2026-12-03T06:08:45.674498Z",
+  "updatedAt": "2026-12-03T06:15:54.046864Z",
   "source": "sql-relay-web"
 }
