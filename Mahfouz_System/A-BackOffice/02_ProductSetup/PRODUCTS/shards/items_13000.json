@@ -1398,11 +1398,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "1",
+      "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "36",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "45",
-      "total_stock": "1",
+      "total_stock": "0",
       "total_consumption": "81",
       "VAT": "NO",
       "price_lbp": "120,000",
@@ -1414,7 +1414,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "36"
         },
         "Medawar": {
@@ -1428,7 +1428,7 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "1",
+      "totalStock": "0",
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -3365,9 +3365,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "43",
       "consumption_in_geitawi_branch": "179",
-      "stock_in_medawar_branch": "339",
+      "stock_in_medawar_branch": "338",
       "consumption_in_medawar_branch": "223",
-      "total_stock": "382",
+      "total_stock": "381",
       "total_consumption": "402",
       "VAT": "YES",
       "price_lbp": "60,000",
@@ -3383,7 +3383,7 @@
           "consumption": "179"
         },
         "Medawar": {
-          "stock": "339",
+          "stock": "338",
           "consumption": "223"
         }
       },
@@ -3393,7 +3393,7 @@
       "vat": "yes",
       "barcode2": "5287000669092",
       "barcodes": "",
-      "totalStock": "382",
+      "totalStock": "381",
       "cost_ttc": 0.46065,
       "cost_ht": 0.415,
       "cost_currency": "USD",
@@ -5833,9 +5833,9 @@
       "category": "CHI TAYIB",
       "sub_category": "Crackers",
       "offers": "0",
-      "stock_in_geitawi_branch": "4",
+      "stock_in_geitawi_branch": "28",
       "consumption_in_geitawi_branch": "15",
-      "stock_in_medawar_branch": "14.29",
+      "stock_in_medawar_branch": "-9.71",
       "consumption_in_medawar_branch": "21",
       "total_stock": "18.29",
       "total_consumption": "36",
@@ -5849,11 +5849,11 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "4",
+          "stock": "28",
           "consumption": "15"
         },
         "Medawar": {
-          "stock": "14.29",
+          "stock": "-9.71",
           "consumption": "21"
         }
       },
@@ -8936,6 +8936,6 @@
       "sub": "SOUP"
     }
   ],
-  "updatedAt": "2026-12-03T12:16:37.347627Z",
+  "updatedAt": "2026-12-03T12:31:28.303163Z",
   "source": "sql-relay-web"
 }
