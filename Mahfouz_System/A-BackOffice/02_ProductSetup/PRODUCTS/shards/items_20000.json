@@ -25462,10 +25462,10 @@
       "vat": "yes",
       "price_lbp": "110,000",
       "cost": "0.83",
-      "total_stock": "0",
+      "total_stock": "24",
       "total_consumption": "3",
       "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "24",
       "branches": {
         "geitawi": {
           "stock": "0.0",
@@ -25480,7 +25480,7 @@
           "consumption": "0.0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "24",
           "consumption": "0"
         },
         "Geitawi": {
@@ -25513,14 +25513,14 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "cost_ht": "0.8292",
+      "cost_ht": 0.8291666666666666,
       "costUsd": 0.83,
       "cost_ht_usd": 0.8291666666666666,
       "cost_formula": "sale_price_usd_div_1.2",
       "cost_formula_applied_at_utc": "2026-05-13T07:29:23.147369Z",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20428.jpg",
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20428.jpg",
-      "totalStock": "0",
+      "totalStock": "24",
       "price_usd": "1.22",
       "arabic_name": "",
       "name_ar": "",
@@ -25532,7 +25532,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "cost_ttc": "0.9204",
+      "cost_ttc": 0.920375,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1781852992002",
@@ -25543,7 +25543,8 @@
       "sub2": "",
       "newItems": "",
       "deliveryRules": "0.005",
-      "cost_ttc_usd": 0.920375
+      "cost_ttc_usd": 0.920375,
+      "supplier_cost_currency": "USD"
     },
     {
       "id": "20429",
@@ -30104,6 +30105,6 @@
       "sub": "FROZEN FOOD"
     }
   ],
-  "updatedAt": "2026-12-03T11:20:35.344160Z",
+  "updatedAt": "2026-12-03T11:28:12.647848Z",
   "source": "sql-relay-web"
 }
