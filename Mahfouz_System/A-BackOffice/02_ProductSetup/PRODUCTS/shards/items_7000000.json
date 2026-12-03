@@ -3686,9 +3686,9 @@
       "barcode2": "",
       "secondBarcode": "",
       "barcodes": "",
-      "Product Description": "CHRISTMAS TOWEL",
-      "product_description": "CHRISTMAS TOWEL",
-      "description": "CHRISTMAS TOWEL",
+      "Product Description": "CHRISTMAS TOWEL\n1 PC RANDOM",
+      "product_description": "CHRISTMAS TOWEL\n1 PC RANDOM",
+      "description": "CHRISTMAS TOWEL\n1 PC RANDOM",
       "SUPPLIERS": "NOUNA'S FOOD",
       "supplier": "NOUNA'S FOOD",
       "unit": "",
@@ -3705,8 +3705,8 @@
       "cost_currency": "USD",
       "VAT": "NO",
       "vat": "no",
-      "expiry_days": "0",
-      "expiryDays": 0,
+      "expiry_days": "365",
+      "expiryDays": 365,
       "offers": "0",
       "new_items": "x",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID7000110.jpg",
@@ -3729,6 +3729,18 @@
       },
       "total_stock": "9",
       "totalStock": "9",
+      "toters": {
+        "enabled": true,
+        "priceMultiplier": 1.0005,
+        "priceUsd": 6.67,
+        "originalPriceLbpAtUpdate": 600000,
+        "fxAtUpdate": 90000.0,
+        "order": 130,
+        "category": "CHRISTMAS",
+        "addOns": "None",
+        "sourceTemplateName": "",
+        "updatedAtUtc": "2026-12-03T06:38:46.549123Z"
+      },
       "subCategory": "CHRISTMAS",
       "sub": "CHRISTMAS",
       "stock_in_geitawi_branch": "0",
@@ -7729,6 +7741,6 @@
       "stock_in_medawar_branch": "0"
     }
   ],
-  "updatedAt": "2026-12-03T06:07:25.008446Z",
+  "updatedAt": "2026-12-03T06:39:15.503561Z",
   "source": "sql-relay-web"
 }
