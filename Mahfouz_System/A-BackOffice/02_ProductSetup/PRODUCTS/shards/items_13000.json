@@ -1346,9 +1346,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "2",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "3",
       "consumption_in_medawar_branch": "4",
-      "total_stock": "1",
+      "total_stock": "4",
       "total_consumption": "6",
       "VAT": "YES",
       "price_lbp": "1,275,000",
@@ -1364,7 +1364,7 @@
           "consumption": "2"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "3",
           "consumption": "4"
         }
       },
@@ -1372,7 +1372,7 @@
       "supplier": "KTE KFOURY TRADING EST",
       "subcategory": "TISSUES & TOILET PAPER",
       "vat": "yes",
-      "totalStock": "1",
+      "totalStock": "4",
       "barcode2": "",
       "barcodes": "",
       "cost_ttc": 10.585700000000001,
@@ -3532,9 +3532,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "6",
       "consumption_in_medawar_branch": "1",
-      "total_stock": "0",
+      "total_stock": "6",
       "total_consumption": "1",
       "VAT": "YES",
       "price_lbp": "200,000",
@@ -3550,7 +3550,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "1"
         }
       },
@@ -3560,7 +3560,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
+      "totalStock": "6",
       "cost_ttc": 1.6298500000000002,
       "cost_ht": 1.4683333333333335,
       "cost_currency": "USD",
@@ -3571,6 +3571,7 @@
       "cost_ht_usd": 1.4683333333333335,
       "costTtcUsd": 1.6298500000000002,
       "cost_ttc_usd": 1.6298500000000002,
+      "supplier_cost_currency": "USD",
       "subCategory": "TRASH BAGS",
       "sub": "TRASH BAGS"
     },
@@ -3940,14 +3941,14 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "2",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "6",
       "consumption_in_medawar_branch": "1",
-      "total_stock": "0",
+      "total_stock": "6",
       "total_consumption": "3",
       "VAT": "NO",
       "price_lbp": "415,000",
       "price_usd": "4.61",
-      "cost": "3.83",
+      "cost": "3.97",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID13207.jpg",
       "new_items": "",
       "manual": "",
@@ -3958,7 +3959,7 @@
           "consumption": "2"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "1"
         }
       },
@@ -3968,16 +3969,16 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": 3.8333333333333335,
-      "cost_ht": 3.8333333333333335,
+      "totalStock": "6",
+      "cost_ttc": 3.9683333333333333,
+      "cost_ht": 3.9683333333333333,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1782979660308",
       "latest_purchase_cost_date": "2026-07-02",
-      "costHtUsd": 3.8333333333333335,
-      "cost_ht_usd": 3.8333333333333335,
-      "costTtcUsd": 3.8333333333333335,
+      "costHtUsd": 3.9683333333333333,
+      "cost_ht_usd": 3.9683333333333333,
+      "costTtcUsd": 3.9683333333333333,
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -3988,7 +3989,8 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "cost_ttc_usd": 3.8333333333333335,
+      "cost_ttc_usd": 3.9683333333333333,
+      "supplier_cost_currency": "USD",
       "subCategory": "femi care",
       "sub": "femi care"
     },
@@ -8934,6 +8936,6 @@
       "sub": "SOUP"
     }
   ],
-  "updatedAt": "2026-12-03T11:32:23.315440Z",
+  "updatedAt": "2026-12-03T11:53:11.411863Z",
   "source": "sql-relay-web"
 }
