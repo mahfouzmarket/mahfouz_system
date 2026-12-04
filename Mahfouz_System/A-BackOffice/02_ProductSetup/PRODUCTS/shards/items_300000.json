@@ -2762,15 +2762,15 @@
       "expiry_days": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "7",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "24",
       "consumption_in_medawar_branch": "5",
-      "total_stock": "0",
+      "total_stock": "24",
       "total_consumption": "12",
       "VAT": "YES",
       "price_lbp": "130,000",
       "price_usd": "1.44",
       "cost": "1.13",
-      "cost_ht": "1.1252",
+      "cost_ht": 1.1251666666666666,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID300042.jpg",
       "new_items": "x",
       "manual": "",
@@ -2786,7 +2786,7 @@
           "consumption": "7"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "24",
           "consumption": "5"
         }
       },
@@ -2796,8 +2796,8 @@
       "supplier": "AOUN FOOD CO",
       "subcategory": "SEEDS",
       "vat": "yes",
-      "totalStock": "0",
-      "cost_ttc": "1.2489",
+      "totalStock": "24",
+      "cost_ttc": 1.2489350000000001,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782283345048",
@@ -2815,6 +2815,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 1.2489350000000001,
+      "supplier_cost_currency": "USD",
       "subCategory": "SEEDS",
       "sub": "SEEDS"
     },
@@ -14139,15 +14140,15 @@
       "price_lbp": "125,000",
       "price_usd": "1.39",
       "cost": "1.21",
-      "cost_ht": "1.2052",
+      "cost_ht": 1.2051666666666667,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID300223.jpg",
       "new_items": "x",
-      "total_stock": "5",
-      "totalStock": "5",
-      "stock_in_medawar_branch": "3",
+      "total_stock": "11",
+      "totalStock": "11",
+      "stock_in_medawar_branch": "9",
       "branches": {
         "Medawar": {
-          "stock": "3",
+          "stock": "9",
           "consumption": "2"
         },
         "Geitawi": {
@@ -14159,7 +14160,7 @@
       "consumption_in_geitawi_branch": "10",
       "consumption_in_medawar_branch": "2",
       "total_consumption": "12",
-      "cost_ttc": "1.2052",
+      "cost_ttc": 1.2051666666666667,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1782106877248",
@@ -14172,6 +14173,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 1.2051666666666667,
+      "supplier_cost_currency": "USD",
       "subcategory": "SEEDS",
       "subCategory": "SEEDS",
       "sub": "SEEDS",
@@ -31809,6 +31811,6 @@
       "vat": "yes"
     }
   ],
-  "updatedAt": "2026-12-04T10:35:14.601796Z",
+  "updatedAt": "2026-12-04T10:57:17.945555Z",
   "source": "sql-relay-web"
 }
