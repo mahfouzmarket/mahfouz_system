@@ -77,9 +77,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "2",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "13",
       "consumption_in_medawar_branch": "5",
-      "total_stock": "3",
+      "total_stock": "15",
       "total_consumption": "5",
       "VAT": "YES",
       "price_lbp": "105,000",
@@ -95,7 +95,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "13",
           "consumption": "5"
         }
       },
@@ -105,16 +105,16 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "3",
-      "cost_ttc": "0.8325",
-      "cost_ht": "0.7500",
+      "totalStock": "15",
+      "cost_ttc": 0.75,
+      "cost_ht": 0.75,
       "cost_currency": "USD",
-      "cost_vat_included": true,
+      "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1783324656491",
       "latest_purchase_cost_date": "2026-07-06",
       "costHtUsd": 0.75,
       "cost_ht_usd": 0.75,
-      "costTtcUsd": 0.8325,
+      "costTtcUsd": 0.75,
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -125,7 +125,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "cost_ttc_usd": 0.8325,
+      "cost_ttc_usd": 0.75,
       "supplier_cost_currency": "USD",
       "subCategory": "SEEDS",
       "sub": "SEEDS"
@@ -1735,6 +1735,6 @@
       "subCategory": "cans & jams"
     }
   ],
-  "updatedAt": "2026-12-04T10:40:20.305432Z",
+  "updatedAt": "2026-12-04T10:53:21.754577Z",
   "source": "sql-relay-web"
 }
