@@ -7988,11 +7988,11 @@
       "linked_profile_item_id": "7000188",
       "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "CHRISTMAS",
-      "subCategory": "CHRISTMAS",
-      "sub": "CHRISTMAS",
-      "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_nouna_branch": "6",
       "branches": {
+        "Nouna": {
+          "stock": "6"
+        },
         "Geitawi": {
           "stock": "0"
         },
@@ -8000,10 +8000,14 @@
           "stock": "0"
         }
       },
-      "total_stock": "0",
-      "totalStock": "0"
+      "total_stock": "6",
+      "totalStock": "6",
+      "subCategory": "CHRISTMAS",
+      "sub": "CHRISTMAS",
+      "stock_in_geitawi_branch": "0",
+      "stock_in_medawar_branch": "0"
     }
   ],
-  "updatedAt": "2026-12-04T09:45:19.406912Z",
+  "updatedAt": "2026-12-04T09:50:48.781709Z",
   "source": "sql-relay-web"
 }
