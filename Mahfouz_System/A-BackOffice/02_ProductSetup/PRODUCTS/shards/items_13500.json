@@ -2085,9 +2085,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "48",
       "consumption_in_medawar_branch": "18",
-      "total_stock": "0",
+      "total_stock": "48",
       "total_consumption": "19",
       "VAT": "YES",
       "price_lbp": "60,000",
@@ -2103,7 +2103,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "48",
           "consumption": "18"
         }
       },
@@ -2113,9 +2113,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "0.6706",
-      "cost_ht": "0.6042",
+      "totalStock": "48",
+      "cost_ttc": 0.670625,
+      "cost_ht": 0.6041666666666666,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1780567723251",
@@ -2134,6 +2134,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 0.670625,
+      "supplier_cost_currency": "USD",
       "subCategory": "MASTER",
       "sub": "MASTER"
     },
@@ -2148,9 +2149,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "16",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "48",
       "consumption_in_medawar_branch": "18",
-      "total_stock": "0",
+      "total_stock": "48",
       "total_consumption": "34",
       "VAT": "YES",
       "price_lbp": "60,000",
@@ -2166,7 +2167,7 @@
           "consumption": "16"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "48",
           "consumption": "18"
         }
       },
@@ -2176,8 +2177,8 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "cost_ttc": "0.6706",
-      "cost_ht": "0.6042",
+      "cost_ttc": 0.670625,
+      "cost_ht": 0.6041666666666666,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1776421482792",
@@ -2185,7 +2186,7 @@
       "costHtUsd": 0.6041666666666666,
       "cost_ht_usd": 0.6041666666666666,
       "costTtcUsd": 0.670625,
-      "totalStock": "0",
+      "totalStock": "48",
       "cost_ttc_usd": 0.670625,
       "arabic_name": "",
       "name_ar": "",
@@ -2197,6 +2198,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "MASTER",
       "sub": "MASTER"
     },
@@ -8060,11 +8062,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "23",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "3",
       "total_consumption": "23",
       "VAT": "YES",
       "price_lbp": "110,000",
@@ -8076,7 +8078,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "3",
           "consumption": "23"
         },
         "Medawar": {
@@ -8090,7 +8092,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
+      "totalStock": "3",
       "cost_ttc": 1.3875000000000002,
       "cost_ht": 1.25,
       "cost_currency": "USD",
@@ -9304,6 +9306,6 @@
       "sub": "hair care"
     }
   ],
-  "updatedAt": "2026-12-04T10:24:53.401987Z",
+  "updatedAt": "2026-12-04T10:39:31.630159Z",
   "source": "sql-relay-web"
 }
