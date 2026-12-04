@@ -7850,7 +7850,7 @@
       "vat": "no",
       "price_lbp": "700,000",
       "cost": "11.05",
-      "total_stock": "0",
+      "total_stock": "8",
       "total_consumption": "0.0",
       "stock_in_geitawi_branch": "0",
       "stock_in_medawar_branch": "0",
@@ -7874,6 +7874,9 @@
         "Geitawi": {
           "consumption": "0.0",
           "stock": "0"
+        },
+        "Nouna": {
+          "stock": "8"
         }
       },
       "created_by_user_code": "1",
@@ -7919,7 +7922,7 @@
       "scale_code": "",
       "scaleCode": "",
       "price_usd": "7.78",
-      "totalStock": "0",
+      "totalStock": "8",
       "cost_ttc": "10.8300",
       "costTtcUsd": 10.83,
       "costHtUsd": 11.05,
@@ -7947,7 +7950,8 @@
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "20625",
       "linked_profile_category": "NOUNA'S FOOD",
-      "linked_profile_sub_category": "CHRISTMAS"
+      "linked_profile_sub_category": "CHRISTMAS",
+      "stock_in_nouna_branch": "8"
     },
     {
       "id": "20626",
@@ -31599,6 +31603,6 @@
       "sub": "DAIRY PRODUCTS"
     }
   ],
-  "updatedAt": "2026-12-04T08:30:11.943773Z",
+  "updatedAt": "2026-12-04T08:37:19.493487Z",
   "source": "sql-relay-web"
 }
