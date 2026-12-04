@@ -139,9 +139,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "2",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "1",
+      "total_stock": "3",
       "total_consumption": "0",
       "VAT": "YES",
       "price_lbp": "120,000",
@@ -161,13 +161,13 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "2",
           "consumption": "0"
         }
       },
-      "totalStock": "1",
-      "cost_ttc": "1.1322",
-      "cost_ht": "1.0200",
+      "totalStock": "3",
+      "cost_ttc": 1.1322,
+      "cost_ht": 1.02,
       "costTtcUsd": 1.1322,
       "cost_ttc_usd": 1.1322,
       "costHtUsd": 1.02,
@@ -186,6 +186,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "BAKING & COOKING",
       "sub": "BAKING & COOKING"
     },
@@ -200,9 +201,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "2",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "2",
       "total_consumption": "0",
       "VAT": "YES",
       "price_lbp": "95,000",
@@ -222,15 +223,15 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "2",
           "consumption": "0"
         }
       },
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "0.9213",
-      "cost_ht": "0.8300",
+      "totalStock": "2",
+      "cost_ttc": 0.9213,
+      "cost_ht": 0.83,
       "costTtcUsd": 0.9213,
       "cost_ttc_usd": 0.9213,
       "costHtUsd": 0.83,
@@ -247,6 +248,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "BAKING & COOKING",
       "sub": "BAKING & COOKING"
     },
@@ -451,9 +453,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "2",
       "consumption_in_geitawi_branch": "3",
-      "stock_in_medawar_branch": "7",
+      "stock_in_medawar_branch": "19",
       "consumption_in_medawar_branch": "5",
-      "total_stock": "9",
+      "total_stock": "21",
       "total_consumption": "8",
       "VAT": "YES",
       "price_lbp": "70,000",
@@ -469,7 +471,7 @@
           "consumption": "3"
         },
         "Medawar": {
-          "stock": "7",
+          "stock": "19",
           "consumption": "5"
         }
       },
@@ -479,9 +481,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "9",
-      "cost_ttc": "0.5883",
-      "cost_ht": "0.5300",
+      "totalStock": "21",
+      "cost_ttc": 0.5883,
+      "cost_ht": 0.53,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1780641478317",
@@ -500,6 +502,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "BAKING & COOKING",
       "sub": "BAKING & COOKING"
     },
@@ -715,9 +718,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "4",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "13",
       "consumption_in_medawar_branch": "5",
-      "total_stock": "1",
+      "total_stock": "13",
       "total_consumption": "9",
       "VAT": "YES",
       "price_lbp": "35,000",
@@ -733,7 +736,7 @@
           "consumption": "4"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "13",
           "consumption": "5"
         }
       },
@@ -741,9 +744,9 @@
       "supplier": "HINTRAG",
       "subcategory": "HOT DRINKS",
       "vat": "yes",
-      "totalStock": "1",
-      "cost_ttc": "0.2905",
-      "cost_ht": "0.2617",
+      "totalStock": "13",
+      "cost_ttc": 0.29045000000000004,
+      "cost_ht": 0.26166666666666666,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-20260101-20260415-M-13559-2026-02-13",
@@ -767,6 +770,7 @@
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID2608.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID2608.jpg",
       "image_updated_at_utc": "2026-11-26T22:13:18.362742Z",
+      "supplier_cost_currency": "USD",
       "subCategory": "HOT DRINKS",
       "sub": "HOT DRINKS"
     },
@@ -2901,6 +2905,6 @@
       "subCategory": "DAIRY PRODUCTS"
     }
   ],
-  "updatedAt": "2026-12-04T10:33:42.879837Z",
+  "updatedAt": "2026-12-04T10:43:26.356723Z",
   "source": "sql-relay-web"
 }
