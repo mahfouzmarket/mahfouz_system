@@ -201,9 +201,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "5",
-      "stock_in_medawar_branch": "2",
+      "stock_in_medawar_branch": "14",
       "consumption_in_medawar_branch": "5",
-      "total_stock": "2",
+      "total_stock": "14",
       "total_consumption": "10",
       "VAT": "YES",
       "price_lbp": "30,000",
@@ -219,7 +219,7 @@
           "consumption": "5"
         },
         "Medawar": {
-          "stock": "2",
+          "stock": "14",
           "consumption": "5"
         }
       },
@@ -229,9 +229,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "2",
-      "cost_ttc": "0.2590",
-      "cost_ht": "0.2333",
+      "totalStock": "14",
+      "cost_ttc": 0.259,
+      "cost_ht": 0.2333333333333333,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1779694704141",
@@ -250,6 +250,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "herbs & spices",
       "sub": "herbs & spices"
     },
@@ -329,7 +330,7 @@
       "consumption_in_geitawi_branch": "1",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "4",
+      "total_stock": "16",
       "total_consumption": "1",
       "VAT": "YES",
       "price_lbp": "30,000",
@@ -345,7 +346,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "3",
+          "stock": "15",
           "consumption": "0"
         },
         "medawar": {
@@ -359,9 +360,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "4",
-      "cost_ttc": "0.2451",
-      "cost_ht": "0.2208",
+      "totalStock": "16",
+      "cost_ttc": 0.245125,
+      "cost_ht": 0.22083333333333333,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1783324921094",
@@ -380,6 +381,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 0.245125,
+      "supplier_cost_currency": "USD",
       "subCategory": "herbs & spices",
       "sub": "herbs & spices"
     },
@@ -394,9 +396,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "4",
-      "stock_in_medawar_branch": "6",
+      "stock_in_medawar_branch": "18",
       "consumption_in_medawar_branch": "6",
-      "total_stock": "9",
+      "total_stock": "21",
       "total_consumption": "10",
       "VAT": "YES",
       "price_lbp": "60,000",
@@ -412,7 +414,7 @@
           "consumption": "4"
         },
         "Medawar": {
-          "stock": "6",
+          "stock": "18",
           "consumption": "6"
         }
       },
@@ -422,9 +424,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "9",
-      "cost_ttc": "0.4625",
-      "cost_ht": "0.4167",
+      "totalStock": "21",
+      "cost_ttc": 0.4625000000000001,
+      "cost_ht": 0.4166666666666667,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1783324921094",
@@ -443,6 +445,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "herbs & spices",
       "sub": "herbs & spices"
     },
@@ -814,9 +817,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "5",
-      "stock_in_medawar_branch": "2",
+      "stock_in_medawar_branch": "14",
       "consumption_in_medawar_branch": "8",
-      "total_stock": "2",
+      "total_stock": "14",
       "total_consumption": "13",
       "VAT": "YES",
       "price_lbp": "40,000",
@@ -832,7 +835,7 @@
           "consumption": "5"
         },
         "Medawar": {
-          "stock": "2",
+          "stock": "14",
           "consumption": "8"
         }
       },
@@ -849,7 +852,7 @@
       "supplier": "AOUN FOOD CO",
       "subcategory": "herbs & spices",
       "vat": "yes",
-      "totalStock": "2",
+      "totalStock": "14",
       "cost_ttc": 0.31912500000000005,
       "cost_currency": "USD",
       "cost_vat_included": true,
@@ -859,6 +862,7 @@
       "cost_ht_usd": 0.28750000000000003,
       "costTtcUsd": 0.31912500000000005,
       "cost_ttc_usd": 0.31912500000000005,
+      "supplier_cost_currency": "USD",
       "subCategory": "herbs & spices",
       "sub": "herbs & spices"
     },
@@ -2903,6 +2907,6 @@
       "sub": "cans & jams"
     }
   ],
-  "updatedAt": "2026-12-04T09:13:42.652318Z",
+  "updatedAt": "2026-12-04T11:00:18.683642Z",
   "source": "sql-relay-web"
 }
