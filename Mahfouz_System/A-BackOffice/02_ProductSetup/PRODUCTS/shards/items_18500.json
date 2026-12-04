@@ -5790,9 +5790,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "6",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "6",
       "total_consumption": "1",
       "VAT": "NO",
       "price_lbp": "90,000",
@@ -5808,7 +5808,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "0"
         }
       },
@@ -5818,9 +5818,9 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "0.8558",
-      "cost_ht": "0.8558",
+      "totalStock": "6",
+      "cost_ttc": 0.8558333333333333,
+      "cost_ht": 0.8558333333333333,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1780904889709",
@@ -5839,6 +5839,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 0.8558333333333333,
+      "supplier_cost_currency": "USD",
       "subCategory": "SEEDS",
       "sub": "SEEDS"
     },
@@ -13963,6 +13964,6 @@
       "sub": "FROZEN FOOD"
     }
   ],
-  "updatedAt": "2026-12-04T10:39:31.630159Z",
+  "updatedAt": "2026-12-04T10:57:17.945555Z",
   "source": "sql-relay-web"
 }
