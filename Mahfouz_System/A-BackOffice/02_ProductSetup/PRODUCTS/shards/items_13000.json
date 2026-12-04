@@ -1519,9 +1519,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "4",
       "consumption_in_geitawi_branch": "27",
-      "stock_in_medawar_branch": "26",
+      "stock_in_medawar_branch": "51",
       "consumption_in_medawar_branch": "20",
-      "total_stock": "30",
+      "total_stock": "55",
       "total_consumption": "47",
       "VAT": "NO",
       "price_lbp": "115,000",
@@ -1537,7 +1537,7 @@
           "consumption": "27"
         },
         "Medawar": {
-          "stock": "26",
+          "stock": "51",
           "consumption": "20"
         },
         "Nouna": {
@@ -1550,14 +1550,14 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "30",
+      "totalStock": "55",
       "stock_in_nouna_branch": 0,
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
       "expiry_days": "0",
-      "cost_ht": "1.0900",
-      "cost_ttc": "1.0900",
+      "cost_ht": 1.09,
+      "cost_ttc": 1.09,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1782106532076",
@@ -8668,17 +8668,17 @@
       "vat": "yes",
       "price_lbp": "30,000",
       "cost": "0.23",
-      "total_stock": "0",
+      "total_stock": "24",
       "total_consumption": "0.0",
       "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "24",
       "branches": {
         "Geitawi": {
           "stock": "0",
           "consumption": "0.0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "24",
           "consumption": "0.0"
         },
         "geitawi": {
@@ -8719,7 +8719,7 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "cost_ht": "0.2250",
+      "cost_ht": 0.225,
       "costUsd": 0.37,
       "cost_ht_usd": 0.225,
       "cost_formula": "sale_price_usd_div_1.2",
@@ -8737,15 +8737,16 @@
       "scale_code": "",
       "scaleCode": "",
       "price_usd": "0.33",
-      "totalStock": "0",
-      "cost_ttc": "0.2498",
+      "totalStock": "24",
+      "cost_ttc": 0.24975000000000003,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1783324921094",
       "latest_purchase_cost_date": "2026-07-06",
       "costHtUsd": 0.225,
       "costTtcUsd": 0.24975000000000003,
-      "cost_ttc_usd": 0.24975000000000003
+      "cost_ttc_usd": 0.24975000000000003,
+      "supplier_cost_currency": "USD"
     },
     {
       "id": "13489",
@@ -8936,6 +8937,6 @@
       "sub": "SOUP"
     }
   ],
-  "updatedAt": "2026-12-04T10:43:30.983305Z",
+  "updatedAt": "2026-12-04T11:00:18.683642Z",
   "source": "sql-relay-web"
 }
