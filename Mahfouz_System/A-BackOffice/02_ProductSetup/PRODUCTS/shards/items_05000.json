@@ -1442,9 +1442,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "3",
-      "total_stock": "0",
+      "total_stock": "12",
       "total_consumption": "4",
       "VAT": "NO",
       "price_lbp": "140,000",
@@ -1460,7 +1460,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "12",
           "consumption": "3"
         }
       },
@@ -1470,9 +1470,9 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "1.3340",
-      "cost_ht": "1.3340",
+      "totalStock": "12",
+      "cost_ttc": 1.3339999999999999,
+      "cost_ht": 1.3339999999999999,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1780904889709",
@@ -1491,6 +1491,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 1.3339999999999999,
+      "supplier_cost_currency": "USD",
       "subCategory": "SEEDS",
       "sub": "SEEDS"
     },
@@ -2268,6 +2269,6 @@
       "sub": "EGGS"
     }
   ],
-  "updatedAt": "2026-12-04T10:46:23.722590Z",
+  "updatedAt": "2026-12-04T10:57:17.945555Z",
   "source": "sql-relay-web"
 }
