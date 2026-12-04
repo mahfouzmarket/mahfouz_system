@@ -4491,7 +4491,7 @@
       "consumption_in_geitawi_branch": "1",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "1",
       "VAT": "NO",
       "price_lbp": "300,000",
@@ -4517,7 +4517,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -4527,8 +4527,8 @@
       },
       "product_setup_save_token": "PS-SAVE-17707-1778492507581033",
       "product_setup_saved_at_utc": "2026-05-11T09:41:47.581033Z",
-      "totalStock": "0",
-      "stock_in_nouna_branch": "0",
+      "totalStock": "-1",
+      "stock_in_nouna_branch": "-1",
       "cost_ttc": "3.1600",
       "cost_currency": "USD",
       "cost_vat_included": false,
@@ -8141,9 +8141,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "1",
+      "total_stock": "0",
       "total_consumption": "0",
       "VAT": "YES",
       "price_lbp": "370,000",
@@ -8159,7 +8159,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "0"
         }
       },
@@ -8169,7 +8169,7 @@
       "vat": "yes",
       "barcode2": "8991991594062",
       "barcodes": "",
-      "totalStock": "1",
+      "totalStock": "0",
       "cost_ttc": "3.0525",
       "cost_ht": "2.7500",
       "cost_currency": "USD",
@@ -10294,6 +10294,6 @@
       "subCategory": "shaving"
     }
   ],
-  "updatedAt": "2026-12-04T08:12:21.559338Z",
+  "updatedAt": "2026-12-04T09:17:19.577321Z",
   "source": "sql-relay-web"
 }
