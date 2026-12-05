@@ -676,9 +676,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "8",
       "consumption_in_geitawi_branch": "18",
-      "stock_in_medawar_branch": "8",
+      "stock_in_medawar_branch": "28",
       "consumption_in_medawar_branch": "9",
-      "total_stock": "16",
+      "total_stock": "36",
       "total_consumption": "27",
       "VAT": "YES",
       "price_lbp": "30,000",
@@ -694,7 +694,7 @@
           "consumption": "18"
         },
         "Medawar": {
-          "stock": "8",
+          "stock": "28",
           "consumption": "9"
         }
       },
@@ -704,9 +704,9 @@
       "vat": "yes",
       "barcode2": "6925710730068",
       "barcodes": "",
-      "totalStock": "16",
-      "cost_ttc": "0.1665",
-      "cost_ht": "0.1500",
+      "totalStock": "36",
+      "cost_ttc": 0.1665,
+      "cost_ht": 0.15,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782806842036",
@@ -725,6 +725,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 0.1665,
+      "supplier_cost_currency": "USD",
       "subCategory": "COTTONS",
       "sub": "COTTONS"
     },
@@ -1341,6 +1342,6 @@
       "sub": "deodorant & roll on"
     }
   ],
-  "updatedAt": "2026-12-05T09:20:42.456153Z",
+  "updatedAt": "2026-12-05T09:33:50.253199Z",
   "source": "sql-relay-web"
 }
