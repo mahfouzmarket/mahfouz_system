@@ -8411,20 +8411,20 @@
       "unit": "EACH",
       "VAT": "NO",
       "vat": "no",
-      "cost": "1.00",
-      "cost_ht": "1.0000",
+      "cost": "0.50",
+      "cost_ht": 0.5,
       "lastCostHtUsd": 1.0,
       "price_lbp": "115,000",
       "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
-      "total_stock": "0",
+      "stock_in_medawar_branch": "24",
+      "total_stock": "24",
       "branches": {
         "Geitawi": {
           "stock": "0",
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "24",
           "consumption": "0"
         }
       },
@@ -8448,21 +8448,22 @@
       "manual": "",
       "delivery_rules": "0.005",
       "price_usd": "1.28",
-      "cost_ttc": "1.0000",
+      "cost_ttc": 0.5,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-ENTRY-2026-05-07-MEDAWAR-14413",
       "latest_purchase_cost_date": "2026-05-07",
-      "costHtUsd": 1.0,
-      "cost_ht_usd": 1.0,
-      "costTtcUsd": 1.0,
+      "costHtUsd": 0.5,
+      "cost_ht_usd": 0.5,
+      "costTtcUsd": 0.5,
       "category2": "",
       "sub2": "",
       "newItems": "",
       "deliveryRules": "0.005",
-      "cost_ttc_usd": 1.0,
-      "subCategory": "STATIONARY",
-      "totalStock": "0"
+      "cost_ttc_usd": 0.5,
+      "totalStock": "24",
+      "supplier_cost_currency": "USD",
+      "subCategory": "STATIONARY"
     },
     {
       "id": "100141",
@@ -9906,6 +9907,6 @@
       "branches": {}
     }
   ],
-  "updatedAt": "2026-12-05T09:15:28.134126Z",
+  "updatedAt": "2026-12-05T09:33:50.253199Z",
   "source": "sql-relay-web"
 }
