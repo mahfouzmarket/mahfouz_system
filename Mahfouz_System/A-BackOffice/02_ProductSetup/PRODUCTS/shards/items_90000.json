@@ -362,10 +362,10 @@
       "linked_profile_item_id": "90020",
       "linked_profile_category": "CROISSANT",
       "linked_profile_sub_category": "CROISSANT",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "-1",
       "branches": {
         "Nouna": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Geitawi": {
@@ -381,8 +381,8 @@
           "consumption": "0"
         }
       },
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "-1",
+      "totalStock": "-1",
       "stock_in_geitawi_branch": "0",
       "stock_in_firas_branch": "0",
       "stock_in_medawar_branch": "0",
@@ -7217,9 +7217,9 @@
       "category": "BEVERAGES",
       "sub_category": "MINERAL WATER",
       "offers": "0",
-      "stock_in_geitawi_branch": "-52",
+      "stock_in_geitawi_branch": "128",
       "consumption_in_geitawi_branch": "1043",
-      "stock_in_medawar_branch": "5047",
+      "stock_in_medawar_branch": "4867",
       "consumption_in_medawar_branch": "2270",
       "total_stock": "4996",
       "total_consumption": "3313",
@@ -7233,11 +7233,11 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "-52",
+          "stock": "128",
           "consumption": "1043"
         },
         "Medawar": {
-          "stock": "5047",
+          "stock": "4867",
           "consumption": "2270"
         },
         "Nouna": {
@@ -11735,6 +11735,6 @@
       "subCategory": "EASTER"
     }
   ],
-  "updatedAt": "2026-12-05T10:45:04.041128Z",
+  "updatedAt": "2026-12-05T10:54:02.731467Z",
   "source": "sql-relay-web"
 }
