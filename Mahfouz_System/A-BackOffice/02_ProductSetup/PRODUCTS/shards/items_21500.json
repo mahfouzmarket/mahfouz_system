@@ -8556,7 +8556,7 @@
       "vat": "yes",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "10",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "-1",
       "consumption_in_medawar_branch": "4",
       "branches": {
         "Geitawi": {
@@ -8564,11 +8564,11 @@
           "consumption": "10"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "4"
         }
       },
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "14",
       "secondary_category": "",
       "secondary_subcategory": "",
@@ -8576,7 +8576,7 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "totalStock": "0",
+      "totalStock": "-1",
       "cost_ttc": "0.1388",
       "cost_ht": "0.1250",
       "costTtcUsd": 0.13875,
@@ -27968,6 +27968,6 @@
       "cost_vat_included": false
     }
   ],
-  "updatedAt": "2026-12-05T10:19:45.694943Z",
+  "updatedAt": "2026-12-05T10:53:59.772108Z",
   "source": "sql-relay-web"
 }
