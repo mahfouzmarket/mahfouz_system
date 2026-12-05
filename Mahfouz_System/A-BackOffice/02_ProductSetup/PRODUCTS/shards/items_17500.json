@@ -5538,15 +5538,15 @@
       "expiry_days": "0",
       "stock_in_geitawi_branch": "70",
       "consumption_in_geitawi_branch": "39",
-      "stock_in_medawar_branch": "107",
+      "stock_in_medawar_branch": "307",
       "consumption_in_medawar_branch": "42",
-      "total_stock": "177",
+      "total_stock": "377",
       "total_consumption": "81",
       "VAT": "YES",
       "price_lbp": "85,000",
       "price_usd": "0.94",
       "cost": "0.52",
-      "cost_ht": "0.5200",
+      "cost_ht": 0.52,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID17749.jpg",
       "new_items": "",
       "manual": "",
@@ -5562,7 +5562,7 @@
           "consumption": "39"
         },
         "Medawar": {
-          "stock": "107",
+          "stock": "307",
           "consumption": "42"
         }
       },
@@ -5572,8 +5572,8 @@
       "supplier": "JACK DIB",
       "subcategory": "LIGHTER",
       "vat": "yes",
-      "totalStock": "177",
-      "cost_ttc": "0.5772",
+      "totalStock": "377",
+      "cost_ttc": 0.5772,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782806842036",
@@ -5591,6 +5591,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 0.5772,
+      "supplier_cost_currency": "USD",
       "subCategory": "LIGHTER",
       "sub": "LIGHTER"
     },
@@ -10297,6 +10298,6 @@
       "subCategory": "shaving"
     }
   ],
-  "updatedAt": "2026-12-05T09:08:11.672945Z",
+  "updatedAt": "2026-12-05T09:15:28.134126Z",
   "source": "sql-relay-web"
 }
