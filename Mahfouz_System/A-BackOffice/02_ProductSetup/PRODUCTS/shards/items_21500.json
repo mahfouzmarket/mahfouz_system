@@ -3157,7 +3157,7 @@
       "vat": "yes",
       "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "2",
-      "stock_in_medawar_branch": "2",
+      "stock_in_medawar_branch": "14",
       "consumption_in_medawar_branch": "0",
       "branches": {
         "Geitawi": {
@@ -3165,11 +3165,11 @@
           "consumption": "2"
         },
         "Medawar": {
-          "stock": "2",
+          "stock": "14",
           "consumption": "0"
         }
       },
-      "total_stock": "3",
+      "total_stock": "15",
       "total_consumption": "2",
       "secondary_category": "",
       "secondary_subcategory": "",
@@ -3177,9 +3177,9 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "totalStock": "3",
-      "cost_ttc": "1.1100",
-      "cost_ht": "1.0000",
+      "totalStock": "15",
+      "cost_ttc": 1.11,
+      "cost_ht": 1.0,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1781597420688",
@@ -3192,6 +3192,7 @@
       "newItems": "",
       "deliveryRules": "0.005",
       "cost_ttc_usd": 1.11,
+      "supplier_cost_currency": "USD",
       "subCategory": "COTTONS"
     },
     {
@@ -26110,13 +26111,13 @@
           "consumption": "40"
         },
         "Medawar": {
-          "stock": "43",
+          "stock": "42",
           "consumption": "18"
         }
       },
       "stock_in_geitawi_branch": "16",
-      "total_stock": "59",
-      "stock_in_medawar_branch": "43",
+      "total_stock": "58",
+      "stock_in_medawar_branch": "42",
       "cost": "0.51",
       "Product Description": "MARS 40 GR",
       "SUPPLIERS": "AL RAED TRADING",
@@ -26135,7 +26136,7 @@
       "cost_ht": "0.5123",
       "product_setup_save_token": "PS-SAVE-21946-1779097186404766",
       "product_setup_saved_at_utc": "2026-05-18T09:39:46.404766Z",
-      "totalStock": "59",
+      "totalStock": "58",
       "cost_ttc": "0.5686",
       "cost_currency": "USD",
       "cost_vat_included": true,
@@ -27967,6 +27968,6 @@
       "cost_vat_included": false
     }
   ],
-  "updatedAt": "2026-12-05T09:28:20.919436Z",
+  "updatedAt": "2026-12-05T09:36:19.157855Z",
   "source": "sql-relay-web"
 }
