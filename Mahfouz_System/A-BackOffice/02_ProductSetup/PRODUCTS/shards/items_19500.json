@@ -4384,9 +4384,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "50",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "50",
       "total_consumption": "0",
       "VAT": "NO",
       "price_lbp": "70,000",
@@ -4402,7 +4402,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "50",
           "consumption": "0"
         }
       },
@@ -4412,9 +4412,9 @@
       "vat": "no",
       "barcode2": "6972910244321",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "0.4000",
-      "cost_ht": "0.4000",
+      "totalStock": "50",
+      "cost_ttc": 0.4,
+      "cost_ht": 0.4,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1781770324783",
@@ -4433,6 +4433,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 0.4,
+      "supplier_cost_currency": "USD",
       "subCategory": "LIGHTER",
       "sub": "LIGHTER"
     },
@@ -9123,9 +9124,9 @@
       "offers": "",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "6",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "6",
       "total_consumption": "1",
       "VAT": "YES",
       "price_lbp": "370,000",
@@ -9141,7 +9142,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "0"
         }
       },
@@ -9153,7 +9154,7 @@
       "barcode2": "",
       "barcodes": "",
       "expiry_days": "0",
-      "cost_ht": "2.7500",
+      "cost_ht": 2.75,
       "linked_profile_enabled": false,
       "linked_profile_repo_root": "",
       "linked_profile_item_id": "",
@@ -9162,7 +9163,7 @@
       "name": "GILLETTE GEL SPORT TRIUMPH 48HR PROTECTION",
       "subcategory": "deodorant & roll on",
       "vat": "yes",
-      "cost_ttc": "3.0525",
+      "cost_ttc": 3.0525,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1779783927340",
@@ -9181,12 +9182,13 @@
       "scaleCode": "",
       "scale_plu": 0,
       "scalePlu": 0,
-      "totalStock": "0",
+      "totalStock": "6",
       "category2": "",
       "sub2": "",
       "newItems": "",
       "deliveryRules": "0.005",
       "cost_ttc_usd": 3.0525,
+      "supplier_cost_currency": "USD",
       "subCategory": "deodorant & roll on"
     },
     {
@@ -13390,9 +13392,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "8",
       "consumption_in_geitawi_branch": "2",
-      "stock_in_medawar_branch": "10",
+      "stock_in_medawar_branch": "9",
       "consumption_in_medawar_branch": "2",
-      "total_stock": "18",
+      "total_stock": "17",
       "total_consumption": "4",
       "VAT": "YES",
       "price_lbp": "160,000",
@@ -13408,7 +13410,7 @@
           "consumption": "2"
         },
         "Medawar": {
-          "stock": "10",
+          "stock": "9",
           "consumption": "2"
         }
       },
@@ -13416,7 +13418,7 @@
       "supplier": "JACK DIB",
       "subcategory": "BRUSHES",
       "vat": "yes",
-      "totalStock": "18",
+      "totalStock": "17",
       "cost_ttc": 1.11,
       "cost_ht": 1.0,
       "cost_currency": "USD",
@@ -18422,6 +18424,6 @@
       "totalStock": "0"
     }
   ],
-  "updatedAt": "2026-12-05T09:05:24.344311Z",
+  "updatedAt": "2026-12-05T09:15:28.134126Z",
   "source": "sql-relay-web"
 }
