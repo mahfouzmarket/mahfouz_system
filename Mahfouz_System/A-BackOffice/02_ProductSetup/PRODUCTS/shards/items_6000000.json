@@ -882,8 +882,8 @@
       "supplier": "NOUNA'S FOOD",
       "unit": "-",
       "category": "NOUNA'S FOOD",
-      "sub_category": "NOUNA'S FOOD",
-      "subcategory": "NOUNA'S FOOD",
+      "sub_category": "CHRISTMAS",
+      "subcategory": "CHRISTMAS",
       "price_lbp": "2,520,000",
       "priceLbp": 2520000,
       "price_usd": "28.00",
@@ -902,7 +902,7 @@
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "6000023",
       "linked_profile_category": "NOUNA'S FOOD",
-      "linked_profile_sub_category": "NOUNA'S FOOD",
+      "linked_profile_sub_category": "CHRISTMAS",
       "stock_in_nouna_branch": "3",
       "branches": {
         "Nouna": {
@@ -917,8 +917,20 @@
       },
       "total_stock": "3",
       "totalStock": "3",
-      "subCategory": "NOUNA'S FOOD",
-      "sub": "NOUNA'S FOOD",
+      "toters": {
+        "enabled": true,
+        "priceMultiplier": 1.0,
+        "priceUsd": 28.0,
+        "originalPriceLbpAtUpdate": 2520000,
+        "fxAtUpdate": 90000.0,
+        "order": 137,
+        "category": "CHRISTMAS",
+        "addOns": "None",
+        "sourceTemplateName": "",
+        "updatedAtUtc": "2026-12-06T21:04:13.510275Z"
+      },
+      "subCategory": "CHRISTMAS",
+      "sub": "CHRISTMAS",
       "stock_in_geitawi_branch": "0",
       "stock_in_medawar_branch": "0"
     },
@@ -977,6 +989,6 @@
       "stock_in_medawar_branch": "0"
     }
   ],
-  "updatedAt": "2026-12-06T10:49:41.419710Z",
+  "updatedAt": "2026-12-06T21:04:43.941095Z",
   "source": "sql-relay-web"
 }
