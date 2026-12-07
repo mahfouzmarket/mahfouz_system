@@ -12294,7 +12294,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "SALAD",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "6",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "1",
@@ -12310,7 +12310,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "6"
         },
         "Medawar": {
@@ -12318,7 +12318,7 @@
           "consumption": "1"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -12340,7 +12340,7 @@
       "subcategory": "SALAD",
       "vat": "no",
       "totalStock": "0",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "-1",
       "secondBarcode": "",
       "product_description": "CHICKEN SALAD",
       "description": "CHICKEN SALAD",
@@ -29673,14 +29673,14 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "12",
       "total_consumption": "0",
       "VAT": "NO",
       "price_lbp": "190,000",
       "price_usd": "2.11",
-      "cost": "1.25",
+      "cost": "1.40",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID21478.jpg",
       "new_items": "",
       "manual": "",
@@ -29691,7 +29691,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "12",
           "consumption": "0"
         }
       },
@@ -29701,16 +29701,18 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": 1.25,
-      "cost_ht": 1.25,
+      "totalStock": "12",
+      "cost_ttc": 1.4000000000000001,
+      "cost_ht": 1.4000000000000001,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-20260101-20260415-M-13683-2026-02-23",
       "latest_purchase_cost_date": "2026-02-23",
-      "costHtUsd": 1.25,
-      "cost_ht_usd": 1.25,
-      "costTtcUsd": 1.25,
+      "costHtUsd": 1.4000000000000001,
+      "cost_ht_usd": 1.4000000000000001,
+      "costTtcUsd": 1.4000000000000001,
+      "cost_ttc_usd": 1.4000000000000001,
+      "supplier_cost_currency": "USD",
       "subCategory": "TEA",
       "sub": "TEA"
     },
@@ -29725,9 +29727,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "6",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "9",
+      "total_stock": "15",
       "total_consumption": "0",
       "VAT": "NO",
       "price_lbp": "190,000",
@@ -29743,7 +29745,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "6",
+          "stock": "12",
           "consumption": "0"
         }
       },
@@ -29753,8 +29755,8 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "cost_ttc": "1.4000",
-      "cost_ht": "1.4000",
+      "cost_ttc": 1.4,
+      "cost_ht": 1.4,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1776672139931",
@@ -29762,7 +29764,7 @@
       "costHtUsd": 1.4,
       "cost_ht_usd": 1.4,
       "costTtcUsd": 1.4,
-      "totalStock": "9",
+      "totalStock": "15",
       "cost_ttc_usd": 1.4,
       "arabic_name": "",
       "name_ar": "",
@@ -29774,6 +29776,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "TEA",
       "sub": "TEA"
     },
@@ -31241,6 +31244,6 @@
       "subCategory": "cake"
     }
   ],
-  "updatedAt": "2026-12-07T09:47:09.928423Z",
+  "updatedAt": "2026-12-07T10:09:04.086852Z",
   "source": "sql-relay-web"
 }
