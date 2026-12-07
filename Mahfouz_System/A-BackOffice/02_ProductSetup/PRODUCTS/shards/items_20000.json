@@ -17245,7 +17245,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "SALAD",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "5",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "1",
@@ -17261,7 +17261,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "5"
         },
         "Medawar": {
@@ -17269,7 +17269,7 @@
           "consumption": "1"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -17291,7 +17291,7 @@
       "subcategory": "SALAD",
       "vat": "no",
       "totalStock": "0",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "-1",
       "secondBarcode": "",
       "product_description": "HALLOUM SALAD",
       "description": "HALLOUM SALAD",
@@ -18220,9 +18220,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "115",
-      "stock_in_medawar_branch": "5",
+      "stock_in_medawar_branch": "4",
       "consumption_in_medawar_branch": "87",
-      "total_stock": "8",
+      "total_stock": "7",
       "total_consumption": "202",
       "VAT": "NO",
       "price_lbp": "75,000",
@@ -18238,7 +18238,7 @@
           "consumption": "115"
         },
         "Medawar": {
-          "stock": "5",
+          "stock": "4",
           "consumption": "87"
         }
       },
@@ -18248,7 +18248,7 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "8",
+      "totalStock": "7",
       "cost_ttc": 0.6666666666666666,
       "cost_ht": 0.6666666666666666,
       "cost_currency": "USD",
@@ -30106,6 +30106,6 @@
       "sub": "FROZEN FOOD"
     }
   ],
-  "updatedAt": "2026-12-07T09:45:48.666884Z",
+  "updatedAt": "2026-12-07T10:09:04.086852Z",
   "source": "sql-relay-web"
 }
