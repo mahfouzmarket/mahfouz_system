@@ -5224,11 +5224,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "71",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "35",
-      "total_stock": "0",
+      "total_stock": "3",
       "total_consumption": "106",
       "VAT": "NO",
       "price_lbp": "110,000",
@@ -5240,7 +5240,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "3",
           "consumption": "71"
         },
         "Medawar": {
@@ -5254,7 +5254,7 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
+      "totalStock": "3",
       "cost_ttc": 1.29,
       "cost_ht": 1.29,
       "cost_currency": "USD",
@@ -5291,11 +5291,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "37",
       "stock_in_medawar_branch": "2",
       "consumption_in_medawar_branch": "21",
-      "total_stock": "2",
+      "total_stock": "5",
       "total_consumption": "58",
       "VAT": "YES",
       "price_lbp": "130,000",
@@ -5307,7 +5307,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "3",
           "consumption": "37"
         },
         "Medawar": {
@@ -5323,7 +5323,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "2",
+      "totalStock": "5",
       "cost_ttc": 1.4874000000000003,
       "cost_ht": 1.34,
       "cost_currency": "USD",
@@ -5350,11 +5350,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "3",
+      "stock_in_geitawi_branch": "2",
       "consumption_in_geitawi_branch": "29",
       "stock_in_medawar_branch": "1",
       "consumption_in_medawar_branch": "22",
-      "total_stock": "4",
+      "total_stock": "3",
       "total_consumption": "51",
       "VAT": "YES",
       "price_lbp": "120,000",
@@ -5366,7 +5366,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "3",
+          "stock": "2",
           "consumption": "29"
         },
         "Medawar": {
@@ -5380,7 +5380,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "4",
+      "totalStock": "3",
       "cost_ttc": 1.3875000000000002,
       "cost_ht": 1.25,
       "cost_currency": "USD",
@@ -8377,7 +8377,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "SALAD",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "10",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "5",
@@ -8393,7 +8393,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "10"
         },
         "Medawar": {
@@ -8401,7 +8401,7 @@
           "consumption": "5"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -8428,7 +8428,7 @@
       "description": "TUNA PASTA SALAD",
       "expiryDays": 3,
       "subCategory": "SALAD",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "-1",
       "cost_ttc": "5.3333",
       "cost_currency": "USD",
       "cost_vat_included": false,
@@ -9448,7 +9448,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "SALAD",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "5",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "4",
@@ -9464,7 +9464,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "5"
         },
         "Medawar": {
@@ -9472,7 +9472,7 @@
           "consumption": "4"
         },
         "Nouna": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "0"
         },
         "Firas": {
@@ -9498,7 +9498,7 @@
       "subcategory": "SALAD",
       "vat": "no",
       "totalStock": "1",
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "0",
       "cost_ttc": "4.0000",
       "cost_currency": "USD",
       "cost_vat_included": false,
@@ -9699,6 +9699,6 @@
       "subCategory": "SANDWICHES"
     }
   ],
-  "updatedAt": "2026-12-07T09:59:49.721307Z",
+  "updatedAt": "2026-12-07T10:09:04.086852Z",
   "source": "sql-relay-web"
 }
