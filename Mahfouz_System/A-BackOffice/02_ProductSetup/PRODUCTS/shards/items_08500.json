@@ -54,9 +54,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "2",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "5",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "3",
+      "total_stock": "7",
       "total_consumption": "1",
       "VAT": "YES",
       "price_lbp": "510,000",
@@ -72,7 +72,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "5",
           "consumption": "0"
         }
       },
@@ -82,9 +82,9 @@
       "vat": "yes",
       "barcode2": "6221048600197",
       "barcodes": "",
-      "totalStock": "3",
-      "cost_ttc": "4.6509",
-      "cost_ht": "4.1900",
+      "totalStock": "7",
+      "cost_ttc": 4.650900000000001,
+      "cost_ht": 4.19,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-20260101-20260415-M-14231-2026-04-08",
@@ -118,9 +118,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "4",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "12",
       "total_consumption": "4",
       "VAT": "YES",
       "price_lbp": "280,000",
@@ -136,7 +136,7 @@
           "consumption": "4"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "12",
           "consumption": "0"
         }
       },
@@ -146,9 +146,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "2.4975",
-      "cost_ht": "2.2500",
+      "totalStock": "12",
+      "cost_ttc": 2.4975,
+      "cost_ht": 2.25,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782745872329",
@@ -167,6 +167,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 2.4975,
+      "supplier_cost_currency": "USD",
       "subCategory": "CLOTH CLEANING",
       "sub": "CLOTH CLEANING"
     },
@@ -1342,6 +1343,6 @@
       "sub": "deodorant & roll on"
     }
   ],
-  "updatedAt": "2026-12-07T08:36:00.229647Z",
+  "updatedAt": "2026-12-07T16:11:19.160311Z",
   "source": "sql-relay-web"
 }
