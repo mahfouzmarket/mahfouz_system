@@ -1766,8 +1766,8 @@
       "price_lbp": "190,000",
       "price_usd": "2.11",
       "cost": "1.40",
-      "cost_ttc": "1.4000",
-      "cost_ht": "1.4000",
+      "cost_ttc": 1.4,
+      "cost_ht": 1.4,
       "costTtcUsd": 1.4,
       "costHtUsd": 1.4,
       "cost_ht_usd": 1.4,
@@ -1776,13 +1776,22 @@
       "cost_vat_included": false,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301531.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "12",
+      "totalStock": "12",
+      "stock_in_medawar_branch": "12",
+      "branches": {
+        "Medawar": {
+          "stock": "12"
+        }
+      },
+      "supplier_cost_currency": "USD",
+      "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301531.jpg",
+      "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301531.jpg",
+      "image_updated_at_utc": "2026-12-07T10:08:11.201123Z",
       "subcategory": "TEA",
       "subCategory": "TEA",
       "sub": "TEA",
-      "vat": "no",
-      "branches": {}
+      "vat": "no"
     },
     {
       "id": "301532",
@@ -1809,26 +1818,32 @@
       "scaleCode": "",
       "price_lbp": "55,000",
       "price_usd": "0.61",
-      "cost": "0.34",
-      "cost_ttc": "0.3755",
-      "cost_ht": "0.3383",
-      "costTtcUsd": 0.37555,
-      "costHtUsd": 0.3383333333333333,
-      "cost_ht_usd": 0.3383333333333333,
-      "cost_ttc_usd": 0.37555,
+      "cost": "0.33",
+      "cost_ttc": 0.3333333333333333,
+      "cost_ht": 0.3333333333333333,
+      "costTtcUsd": 0.3333333333333333,
+      "costHtUsd": 0.3333333333333333,
+      "cost_ht_usd": 0.3333333333333333,
+      "cost_ttc_usd": 0.3333333333333333,
       "cost_currency": "USD",
-      "cost_vat_included": true,
+      "cost_vat_included": false,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301532.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "48",
+      "totalStock": "48",
+      "stock_in_medawar_branch": "48",
+      "branches": {
+        "Medawar": {
+          "stock": "48"
+        }
+      },
+      "supplier_cost_currency": "USD",
       "subcategory": "rice cake",
       "subCategory": "rice cake",
       "sub": "rice cake",
-      "vat": "yes",
-      "branches": {}
+      "vat": "yes"
     }
   ],
-  "updatedAt": "2026-12-07T10:01:34.679298Z",
+  "updatedAt": "2026-12-07T10:08:11.201123Z",
   "source": "sql-relay-web"
 }
