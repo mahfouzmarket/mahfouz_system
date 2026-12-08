@@ -6709,19 +6709,19 @@
       "VAT": "YES",
       "vat": "yes",
       "cost": "3.20",
-      "cost_ht": "3.1967",
+      "cost_ht": 3.1966666666666668,
       "lastCostHtUsd": 3.04,
       "price_lbp": "380,000",
       "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
-      "total_stock": "0",
+      "stock_in_medawar_branch": "6",
+      "total_stock": "6",
       "branches": {
         "Geitawi": {
           "stock": "0",
           "consumption": "2"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "4"
         }
       },
@@ -6748,8 +6748,8 @@
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID100117.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID100117.jpg",
       "image_updated_at_utc": "2026-06-26T07:06:01.454462Z",
-      "totalStock": "0",
-      "cost_ttc": "3.5483",
+      "totalStock": "6",
+      "cost_ttc": 3.5483000000000002,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-ENTRY-2026-05-07-MEDAWAR-14411",
@@ -6769,6 +6769,7 @@
       "scaleCode": "",
       "price_usd": "4.22",
       "cost_ttc_usd": 3.5483000000000002,
+      "supplier_cost_currency": "USD",
       "subCategory": "CLOTH CLEANING"
     },
     {
@@ -9915,6 +9916,6 @@
       "branches": {}
     }
   ],
-  "updatedAt": "2026-12-08T12:04:42.200459Z",
+  "updatedAt": "2026-12-08T12:26:41.421260Z",
   "source": "sql-relay-web"
 }
