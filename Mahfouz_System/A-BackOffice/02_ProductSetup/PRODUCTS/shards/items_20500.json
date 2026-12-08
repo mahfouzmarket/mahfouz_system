@@ -7008,7 +7008,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "CHRISTMAS",
       "offers": "0",
-      "stock_in_geitawi_branch": "1",
+      "stock_in_geitawi_branch": "11",
       "consumption_in_geitawi_branch": "0.0",
       "stock_in_medawar_branch": "2",
       "consumption_in_medawar_branch": "0.0",
@@ -7028,7 +7028,7 @@
       "vat": "no",
       "branches": {
         "Geitawi": {
-          "stock": "1",
+          "stock": "11",
           "consumption": "0.0"
         },
         "Medawar": {
@@ -7036,7 +7036,7 @@
           "consumption": "0.0"
         },
         "Nouna": {
-          "stock": "49"
+          "stock": "39"
         },
         "Firas": {
           "stock": "20"
@@ -7046,7 +7046,7 @@
       "linked_profile_enabled": true,
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "20612",
-      "stock_in_nouna_branch": "49",
+      "stock_in_nouna_branch": "39",
       "barcode2": "",
       "barcodes": "",
       "arabic_name": "",
@@ -9486,9 +9486,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "4",
+      "stock_in_medawar_branch": "2",
       "consumption_in_medawar_branch": "37",
-      "total_stock": "4",
+      "total_stock": "2",
       "total_consumption": "37",
       "VAT": "NO",
       "price_lbp": "50,000",
@@ -9504,7 +9504,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "4",
+          "stock": "2",
           "consumption": "37"
         }
       },
@@ -9527,7 +9527,7 @@
       "vat": "no",
       "product_setup_save_token": "PS-SAVE-20653-1779006303600002",
       "product_setup_saved_at_utc": "2026-05-17T08:25:03.600002Z",
-      "totalStock": "4",
+      "totalStock": "2",
       "arabic_name": "كزبرة",
       "name_ar": "كزبرة",
       "description_ar": "كزبرة",
@@ -13066,11 +13066,11 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "CHRISTMAS",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "0.0",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0.0",
-      "total_stock": "0",
+      "total_stock": "2",
       "total_consumption": "0.0",
       "VAT": "NO",
       "price_lbp": "1,350,000",
@@ -13086,12 +13086,15 @@
       "vat": "no",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "0.0"
         },
         "Medawar": {
           "stock": "0",
           "consumption": "0.0"
+        },
+        "Nouna": {
+          "stock": "1"
         }
       },
       "product_description": "SABLE TREE",
@@ -13119,16 +13122,17 @@
         "category": "CHRISTMAS",
         "addOns": "None",
         "sourceTemplateName": "",
-        "updatedAtUtc": "2026-12-07T12:37:59.277647Z"
+        "updatedAtUtc": "2026-12-08T11:27:19.756301Z"
       },
       "linked_profile_enabled": true,
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "20701",
       "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "CHRISTMAS",
+      "stock_in_nouna_branch": "1",
+      "totalStock": "2",
       "subCategory": "CHRISTMAS",
-      "sub": "CHRISTMAS",
-      "totalStock": "0"
+      "sub": "CHRISTMAS"
     },
     {
       "id": "20702",
@@ -31640,6 +31644,6 @@
       "sub": "DAIRY PRODUCTS"
     }
   ],
-  "updatedAt": "2026-12-08T11:20:24.576947Z",
+  "updatedAt": "2026-12-08T11:28:20.240685Z",
   "source": "sql-relay-web"
 }
