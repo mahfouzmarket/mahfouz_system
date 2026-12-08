@@ -2735,7 +2735,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "DESSERT CUPS",
       "offers": "0",
-      "stock_in_geitawi_branch": "-1",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "38",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "8",
@@ -2751,7 +2751,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "-1",
+          "stock": "1",
           "consumption": "38"
         },
         "Medawar": {
@@ -2759,7 +2759,7 @@
           "consumption": "8"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-2",
           "consumption": "0"
         },
         "Firas": {
@@ -2786,7 +2786,7 @@
       "description": "CUSTARD MIX",
       "expiryDays": 10,
       "subCategory": "DESSERT CUPS",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "-2",
       "consumption_in_nouna_branch": "0",
       "cost_ttc": "1.7000",
       "cost_currency": "USD",
@@ -7217,11 +7217,11 @@
       "category": "BEVERAGES",
       "sub_category": "MINERAL WATER",
       "offers": "0",
-      "stock_in_geitawi_branch": "408",
+      "stock_in_geitawi_branch": "384",
       "consumption_in_geitawi_branch": "1043",
       "stock_in_medawar_branch": "7840",
       "consumption_in_medawar_branch": "2270",
-      "total_stock": "8249",
+      "total_stock": "8225",
       "total_consumption": "3313",
       "VAT": "YES",
       "price_lbp": "30,000",
@@ -7233,7 +7233,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "408",
+          "stock": "384",
           "consumption": "1043"
         },
         "Medawar": {
@@ -7255,7 +7255,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "8249",
+      "totalStock": "8225",
       "secondBarcode": "",
       "product_description": "TANNOURINE WATER 0.5",
       "description": "TANNOURINE WATER 0.5",
@@ -11735,6 +11735,6 @@
       "subCategory": "EASTER"
     }
   ],
-  "updatedAt": "2026-12-08T17:08:19.908966Z",
+  "updatedAt": "2026-12-08T17:12:53.256340Z",
   "source": "sql-relay-web"
 }
