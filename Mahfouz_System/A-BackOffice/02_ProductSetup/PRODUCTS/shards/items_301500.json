@@ -1977,7 +1977,7 @@
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
-      "SUPPLIERS": "BITAR INTERNATIONAL S.A.L",
+      "SUPPLIERS": "FDC",
       "unit": "-",
       "category": "FOOD",
       "sub_category": "PASTA & INDOMI",
@@ -1991,26 +1991,36 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "price_lbp": "65,000",
-      "price_usd": "0.72",
-      "cost": "0.59",
-      "cost_ttc": "0.5929",
-      "cost_ht": "0.5929",
-      "costTtcUsd": 0.5929,
-      "costHtUsd": 0.5929,
-      "cost_ht_usd": 0.5929,
-      "cost_ttc_usd": 0.5929,
+      "price_lbp": "80,000",
+      "price_usd": "0.89",
+      "cost": "0.73",
+      "cost_ttc": 0.73,
+      "cost_ht": 0.73,
+      "costTtcUsd": 0.73,
+      "costHtUsd": 0.73,
+      "cost_ht_usd": 0.73,
+      "cost_ttc_usd": 0.73,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301535.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "12",
+      "totalStock": "12",
+      "stock_in_medawar_branch": "7",
+      "branches": {
+        "Medawar": {
+          "stock": "7"
+        },
+        "Geitawi": {
+          "stock": "5"
+        }
+      },
+      "supplier_cost_currency": "USD",
+      "stock_in_geitawi_branch": "5",
       "subcategory": "PASTA & INDOMI",
       "subCategory": "PASTA & INDOMI",
       "sub": "PASTA & INDOMI",
-      "vat": "no",
-      "branches": {}
+      "vat": "no"
     },
     {
       "id": "301536",
@@ -2021,7 +2031,7 @@
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
-      "SUPPLIERS": "MAHMOUD CHOCOLATE USD",
+      "SUPPLIERS": "FDC",
       "unit": "-",
       "category": "CHI TAYIB",
       "sub_category": "Digestive Biscuits",
@@ -2035,28 +2045,38 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "price_lbp": "150,000",
-      "price_usd": "1.67",
-      "cost": "1.25",
-      "cost_ttc": "1.3875",
-      "cost_ht": "1.2500",
-      "costTtcUsd": 1.3875000000000002,
-      "costHtUsd": 1.25,
-      "cost_ht_usd": 1.25,
-      "cost_ttc_usd": 1.3875000000000002,
+      "price_lbp": "120,000",
+      "price_usd": "1.33",
+      "cost": "0.79",
+      "cost_ttc": 0.8713500000000001,
+      "cost_ht": 0.785,
+      "costTtcUsd": 0.8713500000000001,
+      "costHtUsd": 0.785,
+      "cost_ht_usd": 0.785,
+      "cost_ttc_usd": 0.8713500000000001,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301536.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "24",
+      "totalStock": "24",
+      "stock_in_medawar_branch": "14",
+      "branches": {
+        "Medawar": {
+          "stock": "14"
+        },
+        "Geitawi": {
+          "stock": "10"
+        }
+      },
+      "supplier_cost_currency": "USD",
+      "stock_in_geitawi_branch": "10",
       "subcategory": "Digestive Biscuits",
       "subCategory": "Digestive Biscuits",
       "sub": "Digestive Biscuits",
-      "vat": "yes",
-      "branches": {}
+      "vat": "yes"
     }
   ],
-  "updatedAt": "2026-12-08T12:10:53.299603Z",
+  "updatedAt": "2026-12-08T12:18:39.333089Z",
   "source": "sql-relay-web"
 }
