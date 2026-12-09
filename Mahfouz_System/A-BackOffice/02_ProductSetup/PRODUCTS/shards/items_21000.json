@@ -13575,9 +13575,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "2",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "6",
       "consumption_in_medawar_branch": "3",
-      "total_stock": "0",
+      "total_stock": "6",
       "total_consumption": "5",
       "VAT": "NO",
       "price_lbp": "150,000",
@@ -13597,13 +13597,13 @@
           "consumption": "2"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "3"
         }
       },
-      "totalStock": "0",
-      "cost_ttc": "1.4100",
-      "cost_ht": "1.4100",
+      "totalStock": "6",
+      "cost_ttc": 1.41,
+      "cost_ht": 1.41,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-20260101-20260415-M-13898-2026-03-11",
@@ -13624,6 +13624,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 1.41,
+      "supplier_cost_currency": "USD",
       "subCategory": "SEEDS",
       "sub": "SEEDS"
     },
@@ -13638,9 +13639,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "6",
       "consumption_in_medawar_branch": "1",
-      "total_stock": "0",
+      "total_stock": "6",
       "total_consumption": "1",
       "VAT": "NO",
       "price_lbp": "115,000",
@@ -13660,13 +13661,13 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "1"
         }
       },
-      "totalStock": "0",
-      "cost_ttc": "1.0900",
-      "cost_ht": "1.0900",
+      "totalStock": "6",
+      "cost_ttc": 1.09,
+      "cost_ht": 1.09,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1782901897694",
@@ -13687,6 +13688,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 1.09,
+      "supplier_cost_currency": "USD",
       "subCategory": "SEEDS",
       "sub": "SEEDS"
     },
@@ -13701,9 +13703,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "24",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "24",
       "total_consumption": "0",
       "VAT": "NO",
       "price_lbp": "80,000",
@@ -13719,7 +13721,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "24",
           "consumption": "0"
         }
       },
@@ -13727,7 +13729,7 @@
       "supplier": "KTEER TAYIB",
       "subcategory": "BAKING & COOKING",
       "vat": "no",
-      "totalStock": "0",
+      "totalStock": "24",
       "cost_ttc": 0.75,
       "cost_ht": 0.75,
       "cost_currency": "USD",
@@ -31245,6 +31247,6 @@
       "subCategory": "cake"
     }
   ],
-  "updatedAt": "2026-12-09T12:13:24.470779Z",
+  "updatedAt": "2026-12-09T12:47:45.823208Z",
   "source": "sql-relay-web"
 }
