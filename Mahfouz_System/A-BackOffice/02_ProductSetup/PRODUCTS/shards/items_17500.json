@@ -4489,11 +4489,11 @@
       "sub_category": "SANDWICHES",
       "offers": "0",
       "expiry_days": "4",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "1",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "-1",
+      "total_stock": "1",
       "total_consumption": "1",
       "VAT": "NO",
       "price_lbp": "300,000",
@@ -4511,7 +4511,7 @@
       "linked_profile_sub_category": "CLUB SANDWICHES",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "1"
         },
         "Medawar": {
@@ -4519,7 +4519,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "-1",
+          "stock": "0",
           "consumption": "0"
         },
         "Firas": {
@@ -4529,8 +4529,8 @@
       },
       "product_setup_save_token": "PS-SAVE-17707-1778492507581033",
       "product_setup_saved_at_utc": "2026-05-11T09:41:47.581033Z",
-      "totalStock": "-1",
-      "stock_in_nouna_branch": "-1",
+      "totalStock": "1",
+      "stock_in_nouna_branch": "0",
       "cost_ttc": "3.1600",
       "cost_currency": "USD",
       "cost_vat_included": false,
@@ -4873,9 +4873,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "36",
       "consumption_in_geitawi_branch": "165",
-      "stock_in_medawar_branch": "255",
+      "stock_in_medawar_branch": "254",
       "consumption_in_medawar_branch": "355",
-      "total_stock": "291",
+      "total_stock": "290",
       "total_consumption": "520",
       "VAT": "YES",
       "price_lbp": "15,000",
@@ -4891,7 +4891,7 @@
           "consumption": "165"
         },
         "Medawar": {
-          "stock": "255",
+          "stock": "254",
           "consumption": "355"
         },
         "Nouna": {
@@ -4908,7 +4908,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "291",
+      "totalStock": "290",
       "stock_in_nouna_branch": 0,
       "cost_ttc": 0.14800000000000002,
       "cost_ht": 0.13333333333333333,
@@ -10302,6 +10302,6 @@
       "subCategory": "shaving"
     }
   ],
-  "updatedAt": "2026-12-09T06:23:05.725914Z",
+  "updatedAt": "2026-12-09T06:36:06.134285Z",
   "source": "sql-relay-web"
 }
