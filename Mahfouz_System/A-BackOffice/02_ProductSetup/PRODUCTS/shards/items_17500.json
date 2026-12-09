@@ -4493,7 +4493,7 @@
       "consumption_in_geitawi_branch": "1",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "1",
       "VAT": "NO",
       "price_lbp": "300,000",
@@ -4519,7 +4519,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -4529,8 +4529,8 @@
       },
       "product_setup_save_token": "PS-SAVE-17707-1778492507581033",
       "product_setup_saved_at_utc": "2026-05-11T09:41:47.581033Z",
-      "totalStock": "0",
-      "stock_in_nouna_branch": "0",
+      "totalStock": "-1",
+      "stock_in_nouna_branch": "-1",
       "cost_ttc": "3.1600",
       "cost_currency": "USD",
       "cost_vat_included": false,
@@ -4871,11 +4871,11 @@
       "category": "BEVERAGES",
       "sub_category": "juice",
       "offers": "0",
-      "stock_in_geitawi_branch": "37",
+      "stock_in_geitawi_branch": "36",
       "consumption_in_geitawi_branch": "165",
-      "stock_in_medawar_branch": "256",
+      "stock_in_medawar_branch": "255",
       "consumption_in_medawar_branch": "355",
-      "total_stock": "293",
+      "total_stock": "291",
       "total_consumption": "520",
       "VAT": "YES",
       "price_lbp": "15,000",
@@ -4887,11 +4887,11 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "37",
+          "stock": "36",
           "consumption": "165"
         },
         "Medawar": {
-          "stock": "256",
+          "stock": "255",
           "consumption": "355"
         },
         "Nouna": {
@@ -4908,7 +4908,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "293",
+      "totalStock": "291",
       "stock_in_nouna_branch": 0,
       "cost_ttc": 0.14800000000000002,
       "cost_ht": 0.13333333333333333,
@@ -7074,9 +7074,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "7",
       "consumption_in_geitawi_branch": "55",
-      "stock_in_medawar_branch": "7",
+      "stock_in_medawar_branch": "5",
       "consumption_in_medawar_branch": "18",
-      "total_stock": "14",
+      "total_stock": "12",
       "total_consumption": "73",
       "VAT": "NO",
       "price_lbp": "265,000",
@@ -7092,7 +7092,7 @@
           "consumption": "55"
         },
         "Medawar": {
-          "stock": "7",
+          "stock": "5",
           "consumption": "18"
         }
       },
@@ -7102,7 +7102,7 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "14",
+      "totalStock": "12",
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -10302,6 +10302,6 @@
       "subCategory": "shaving"
     }
   ],
-  "updatedAt": "2026-12-09T05:46:18.290773Z",
+  "updatedAt": "2026-12-09T06:18:22.868523Z",
   "source": "sql-relay-web"
 }
