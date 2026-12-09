@@ -12561,8 +12561,8 @@
       "price_lbp": "140,000",
       "price_usd": "1.56",
       "cost": "1.23",
-      "cost_ttc": "1.3653",
-      "cost_ht": "1.2300",
+      "cost_ttc": 1.3653000000000002,
+      "cost_ht": 1.23,
       "costTtcUsd": 1.3653000000000002,
       "costHtUsd": 1.23,
       "cost_ht_usd": 1.23,
@@ -12571,26 +12571,27 @@
       "cost_vat_included": true,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301210.jpg",
       "new_items": "x",
-      "total_stock": "8",
-      "totalStock": "8",
-      "stock_in_medawar_branch": "5",
+      "total_stock": "20",
+      "totalStock": "20",
+      "stock_in_medawar_branch": "14",
       "branches": {
         "Medawar": {
-          "stock": "5",
+          "stock": "14",
           "consumption": "0"
         },
         "Geitawi": {
-          "stock": "3",
+          "stock": "6",
           "consumption": "2"
         }
       },
-      "stock_in_geitawi_branch": "3",
+      "stock_in_geitawi_branch": "6",
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301210.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301210.jpg",
       "image_updated_at_utc": "2026-10-21T10:21:44.487958Z",
       "consumption_in_geitawi_branch": "2",
       "consumption_in_medawar_branch": "0",
       "total_consumption": "2",
+      "supplier_cost_currency": "USD",
       "subcategory": "KETCHUP, MAYO & MUSTARD",
       "subCategory": "KETCHUP, MAYO & MUSTARD",
       "sub": "KETCHUP, MAYO & MUSTARD",
@@ -12632,12 +12633,12 @@
       "cost_vat_included": true,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301211.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
-      "stock_in_medawar_branch": "0",
+      "total_stock": "96",
+      "totalStock": "96",
+      "stock_in_medawar_branch": "96",
       "branches": {
         "Medawar": {
-          "stock": "0",
+          "stock": "96",
           "consumption": "0"
         },
         "Geitawi": {
@@ -12652,6 +12653,7 @@
       "consumption_in_geitawi_branch": "1",
       "consumption_in_medawar_branch": "0",
       "total_consumption": "1",
+      "supplier_cost_currency": "USD",
       "subcategory": "cans & jams",
       "subCategory": "cans & jams",
       "sub": "cans & jams",
@@ -12693,12 +12695,12 @@
       "cost_vat_included": true,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301212.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
-      "stock_in_medawar_branch": "0",
+      "total_stock": "96",
+      "totalStock": "96",
+      "stock_in_medawar_branch": "96",
       "branches": {
         "Medawar": {
-          "stock": "0"
+          "stock": "96"
         },
         "Geitawi": {
           "stock": "0"
@@ -12708,6 +12710,7 @@
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301212.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301212.jpg",
       "image_updated_at_utc": "2026-10-21T10:16:19.345881Z",
+      "supplier_cost_currency": "USD",
       "subcategory": "cans & jams",
       "subCategory": "cans & jams",
       "sub": "cans & jams",
@@ -28927,6 +28930,6 @@
       "vat": "no"
     }
   ],
-  "updatedAt": "2026-12-09T12:58:37.051301Z",
+  "updatedAt": "2026-12-09T13:11:09.200942Z",
   "source": "sql-relay-web"
 }
