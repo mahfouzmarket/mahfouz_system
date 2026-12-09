@@ -5225,11 +5225,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "-1",
       "consumption_in_geitawi_branch": "71",
       "stock_in_medawar_branch": "-1",
       "consumption_in_medawar_branch": "35",
-      "total_stock": "-1",
+      "total_stock": "-2",
       "total_consumption": "106",
       "VAT": "NO",
       "price_lbp": "110,000",
@@ -5241,7 +5241,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "71"
         },
         "Medawar": {
@@ -5255,7 +5255,7 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "-1",
+      "totalStock": "-2",
       "cost_ttc": 1.29,
       "cost_ht": 1.29,
       "cost_currency": "USD",
@@ -8793,11 +8793,11 @@
       "category": "FOOD",
       "sub_category": "cans & jams",
       "offers": "0",
-      "stock_in_geitawi_branch": "6",
+      "stock_in_geitawi_branch": "4",
       "consumption_in_geitawi_branch": "0",
       "stock_in_medawar_branch": "61",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "67",
+      "total_stock": "65",
       "total_consumption": "0",
       "VAT": "YES",
       "price_lbp": "100,000",
@@ -8809,7 +8809,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "6",
+          "stock": "4",
           "consumption": "0"
         },
         "Medawar": {
@@ -8823,7 +8823,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "67",
+      "totalStock": "65",
       "cost_ttc": 0.8400480000000001,
       "cost_ht": 0.7568,
       "cost_currency": "USD",
@@ -9701,6 +9701,6 @@
       "subCategory": "SANDWICHES"
     }
   ],
-  "updatedAt": "2026-12-09T08:46:45.559077Z",
+  "updatedAt": "2026-12-09T08:54:59.662920Z",
   "source": "sql-relay-web"
 }
