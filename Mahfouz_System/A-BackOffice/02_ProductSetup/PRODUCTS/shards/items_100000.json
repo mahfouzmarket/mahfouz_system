@@ -6250,20 +6250,20 @@
       "unit": "EACH",
       "VAT": "YES",
       "vat": "yes",
-      "cost": "1.42",
-      "cost_ht": "1.4192",
+      "cost": "1.47",
+      "cost_ht": 1.47,
       "lastCostHtUsd": 1.55,
-      "price_lbp": "170,000",
+      "price_lbp": "185,000",
       "stock_in_geitawi_branch": "2",
-      "stock_in_medawar_branch": "0",
-      "total_stock": "2",
+      "stock_in_medawar_branch": "12",
+      "total_stock": "14",
       "branches": {
         "Geitawi": {
           "stock": "2",
           "consumption": "5"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "12",
           "consumption": "4"
         }
       },
@@ -6273,7 +6273,7 @@
       "updatedAt": "2026-05-09T00:32:13",
       "_categoryMethod": "fuzzy",
       "name": "AL WADI AL AKHDAR CHICKPEAS DIP 800 G",
-      "SUPPLIERS": "SMART FUNCTION SOCIETY SARL",
+      "SUPPLIERS": "SMART FUNCTION SOCIETY USD",
       "consumption_in_geitawi_branch": "5",
       "consumption_in_medawar_branch": "4",
       "total_consumption": "9",
@@ -6286,7 +6286,7 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "totalStock": "2",
+      "totalStock": "14",
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -6297,17 +6297,18 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "price_usd": "1.89",
+      "price_usd": "2.06",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID100111.jpg",
-      "cost_ttc": "1.5753",
+      "cost_ttc": 1.6317000000000002,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782716281327",
       "latest_purchase_cost_date": "2026-06-29",
-      "costHtUsd": 1.4191666666666667,
-      "cost_ht_usd": 1.4191666666666667,
-      "costTtcUsd": 1.5752750000000002,
-      "cost_ttc_usd": 1.5752750000000002,
+      "costHtUsd": 1.47,
+      "cost_ht_usd": 1.47,
+      "costTtcUsd": 1.6317000000000002,
+      "cost_ttc_usd": 1.6317000000000002,
+      "supplier_cost_currency": "USD",
       "subCategory": "cans & jams"
     },
     {
@@ -6472,20 +6473,20 @@
       "unit": "EACH",
       "VAT": "YES",
       "vat": "yes",
-      "cost": "1.83",
-      "cost_ht": 1.83,
+      "cost": "1.77",
+      "cost_ht": 1.7733333333333334,
       "lastCostHtUsd": 1.83,
       "price_lbp": "230,000",
       "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
-      "total_stock": "0",
+      "stock_in_medawar_branch": "6",
+      "total_stock": "6",
       "branches": {
         "Geitawi": {
           "stock": "0",
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "6",
           "consumption": "1"
         }
       },
@@ -6495,7 +6496,7 @@
       "updatedAt": "2026-05-09T00:32:13",
       "_categoryMethod": "keyword",
       "name": "AL WADI GRAPE VINEGAR 500 ML",
-      "SUPPLIERS": "SMART FUNCTION SOCIETY SARL",
+      "SUPPLIERS": "SMART FUNCTION SOCIETY USD",
       "consumption_in_geitawi_branch": "1",
       "consumption_in_medawar_branch": "1",
       "total_consumption": "2",
@@ -6525,15 +6526,17 @@
       "scale_plu": 0,
       "scalePlu": 0,
       "price_usd": "2.56",
-      "totalStock": "0",
-      "cost_ttc": 2.0313,
+      "totalStock": "6",
+      "cost_ttc": 1.9684000000000004,
       "cost_currency": "USD",
-      "cost_vat_included": 1,
+      "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "BIMPOS-PUR-ENTRY-2026-05-07-MEDAWAR-14409",
       "latest_purchase_cost_date": "2026-05-07",
-      "costHtUsd": 1.83,
-      "cost_ht_usd": 1.83,
-      "costTtcUsd": 2.0313,
+      "costHtUsd": 1.7733333333333334,
+      "cost_ht_usd": 1.7733333333333334,
+      "costTtcUsd": 1.9684000000000004,
+      "cost_ttc_usd": 1.9684000000000004,
+      "supplier_cost_currency": "USD",
       "subCategory": "VINEGAR & PICKLES"
     },
     {
@@ -9916,6 +9919,6 @@
       "branches": {}
     }
   ],
-  "updatedAt": "2026-12-10T11:46:07.071768Z",
+  "updatedAt": "2026-12-10T12:32:08.584780Z",
   "source": "sql-relay-web"
 }
