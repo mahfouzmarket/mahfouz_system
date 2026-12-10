@@ -7098,7 +7098,7 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "",
-      "delivery_rules": "95000",
+      "delivery_rules": "100000",
       "expiry_days": "0",
       "VAT": "NO",
       "non_stockable": false,
@@ -7107,11 +7107,11 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "price_lbp": "225,000",
-      "price_usd": "2.50",
+      "price_lbp": "95,000",
+      "price_usd": "1.06",
       "cost": "1.03",
-      "cost_ttc": "1.0300",
-      "cost_ht": "1.0300",
+      "cost_ttc": 1.03,
+      "cost_ht": 1.03,
       "costTtcUsd": 1.03,
       "costHtUsd": 1.03,
       "cost_ht_usd": 1.03,
@@ -7120,15 +7120,21 @@
       "cost_vat_included": false,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID500139.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "3",
+      "totalStock": "3",
+      "stock_in_geitawi_branch": "3",
+      "branches": {
+        "Geitawi": {
+          "stock": "3"
+        }
+      },
+      "supplier_cost_currency": "USD",
       "subcategory": "BAKERY",
       "subCategory": "BAKERY",
       "sub": "BAKERY",
-      "vat": "no",
-      "branches": {}
+      "vat": "no"
     }
   ],
-  "updatedAt": "2026-12-10T09:36:27.406351Z",
+  "updatedAt": "2026-12-10T09:43:44.227933Z",
   "source": "sql-relay-web"
 }
