@@ -2325,7 +2325,7 @@
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
-      "SUPPLIERS": "SMART FUNCTION SOCIETY USD",
+      "SUPPLIERS": "SMART FUNCTION SOCIETY SARL",
       "unit": "-",
       "category": "FOOD",
       "sub_category": "FROZEN FOOD",
@@ -2396,8 +2396,8 @@
       "price_lbp": "120,000",
       "price_usd": "1.33",
       "cost": "1.03",
-      "cost_ttc": "1.1433",
-      "cost_ht": "1.0300",
+      "cost_ttc": 1.1433000000000002,
+      "cost_ht": 1.03,
       "costTtcUsd": 1.1433000000000002,
       "costHtUsd": 1.03,
       "cost_ht_usd": 1.03,
@@ -2406,15 +2406,21 @@
       "cost_vat_included": true,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301542.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "12",
+      "totalStock": "12",
+      "stock_in_medawar_branch": "12",
+      "branches": {
+        "Medawar": {
+          "stock": "12"
+        }
+      },
+      "supplier_cost_currency": "USD",
       "subcategory": "BATTERIES",
       "subCategory": "BATTERIES",
       "sub": "BATTERIES",
-      "vat": "yes",
-      "branches": {}
+      "vat": "yes"
     }
   ],
-  "updatedAt": "2026-12-10T12:42:59.896347Z",
+  "updatedAt": "2026-12-10T12:51:02.319012Z",
   "source": "sql-relay-web"
 }
