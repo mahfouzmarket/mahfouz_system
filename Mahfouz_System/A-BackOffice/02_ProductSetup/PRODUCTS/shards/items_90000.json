@@ -4891,16 +4891,16 @@
       "id": "90107",
       "barcode": "270924010",
       "barcodes": "",
-      "Product Description": "MLABAS CHOCO",
-      "product_description": "MLABAS CHOCO",
-      "description": "MLABAS CHOCO",
+      "Product Description": "MLABAS CHOCO 100g",
+      "product_description": "MLABAS CHOCO 100g",
+      "description": "MLABAS CHOCO 100g",
       "brand": "",
       "supplier": "NOUNA'S FOOD",
       "SUPPLIERS": "NOUNA'S FOOD",
       "category": "NOUNA'S FOOD",
-      "sub_category": "CHOCOLATE AND DRAGEE",
-      "subcategory": "CHOCOLATE AND DRAGEE",
-      "subCategory": "CHOCOLATE AND DRAGEE",
+      "sub_category": "CHRISTMAS",
+      "subcategory": "CHRISTMAS",
+      "subCategory": "CHRISTMAS",
       "unit": "EACH",
       "VAT": "NO",
       "vat": "no",
@@ -4956,7 +4956,7 @@
       "consumption_in_medawar_branch": "0",
       "stock_in_the_daily_market_branch": "0.0",
       "consumption_in_the_daily_market_branch": "0.0",
-      "sub": "CHOCOLATE AND DRAGEE",
+      "sub": "CHRISTMAS",
       "secondary_category": "",
       "secondary_subcategory": "",
       "secondary_sub_category": "",
@@ -4993,7 +4993,7 @@
       "secondBarcode": "",
       "expiryDays": 0,
       "linked_profile_category": "NOUNA'S FOOD",
-      "linked_profile_sub_category": "CHOCOLATE AND DRAGEE",
+      "linked_profile_sub_category": "CHRISTMAS",
       "stock_in_nouna_branch": "0",
       "consumption_in_nouna_branch": "0",
       "merged_into_product_id": "200027",
@@ -5002,7 +5002,19 @@
       "priceLbp": 350000,
       "costHtUsd": 3.31,
       "cost_currency": "USD",
-      "stock_in_firas_branch": "0"
+      "stock_in_firas_branch": "0",
+      "toters": {
+        "enabled": true,
+        "priceMultiplier": 1.00028571,
+        "priceUsd": 3.89,
+        "originalPriceLbpAtUpdate": 350000,
+        "fxAtUpdate": 90000.0,
+        "order": 144,
+        "category": "CHRISTMAS",
+        "addOns": "None",
+        "sourceTemplateName": "",
+        "updatedAtUtc": "2026-12-10T08:43:48.874543Z"
+      }
     },
     {
       "id": "90109",
@@ -11735,6 +11747,6 @@
       "subCategory": "EASTER"
     }
   ],
-  "updatedAt": "2026-12-10T08:35:18.062361Z",
+  "updatedAt": "2026-12-10T08:43:49.318148Z",
   "source": "sql-relay-web"
 }
