@@ -138,11 +138,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "-1",
       "consumption_in_geitawi_branch": "96",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "114",
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "210",
       "VAT": "NO",
       "price_lbp": "75,000",
@@ -154,7 +154,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "96"
         },
         "Medawar": {
@@ -168,7 +168,7 @@
       "vat": "no",
       "barcode2": "5287000256278",
       "barcodes": "",
-      "totalStock": "0",
+      "totalStock": "-1",
       "cost_ttc": 0.7222222222222222,
       "cost_ht": 0.7222222222222222,
       "cost_currency": "USD",
@@ -686,11 +686,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "2",
+      "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "72",
       "stock_in_medawar_branch": "2",
       "consumption_in_medawar_branch": "37",
-      "total_stock": "4",
+      "total_stock": "3",
       "total_consumption": "109",
       "VAT": "YES",
       "price_lbp": "190,000",
@@ -702,7 +702,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "2",
+          "stock": "1",
           "consumption": "72"
         },
         "Medawar": {
@@ -716,7 +716,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "4",
+      "totalStock": "3",
       "updatedAt": "2026-05-28T09:41:00",
       "cost_ttc": 2.2866000000000004,
       "cost_ht": 2.06,
@@ -800,11 +800,11 @@
       "category": "FOOD",
       "sub_category": "BAKERY",
       "offers": "0",
-      "stock_in_geitawi_branch": "8",
+      "stock_in_geitawi_branch": "7",
       "consumption_in_geitawi_branch": "79",
       "stock_in_medawar_branch": "5",
       "consumption_in_medawar_branch": "72",
-      "total_stock": "13",
+      "total_stock": "12",
       "total_consumption": "151",
       "VAT": "YES",
       "price_lbp": "100,000",
@@ -816,7 +816,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "8",
+          "stock": "7",
           "consumption": "79"
         },
         "Medawar": {
@@ -830,7 +830,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "13",
+      "totalStock": "12",
       "cost_ttc": 1.0878,
       "cost_ht": 0.9800000000000001,
       "cost_currency": "USD",
@@ -2413,6 +2413,6 @@
       "sub": "cake"
     }
   ],
-  "updatedAt": "2026-12-09T20:50:50.135663Z",
+  "updatedAt": "2026-12-10T04:21:05.889901Z",
   "source": "sql-relay-web"
 }
