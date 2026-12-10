@@ -1274,9 +1274,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "1",
+      "total_stock": "0",
       "total_consumption": "0",
       "VAT": "YES",
       "price_lbp": "370,000",
@@ -1296,13 +1296,13 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "0"
         }
       },
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "1",
+      "totalStock": "0",
       "cost_ttc": "2.2200",
       "cost_ht": "2.0000",
       "cost_currency": "USD",
@@ -4406,9 +4406,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "5",
       "consumption_in_medawar_branch": "6",
-      "total_stock": "3",
+      "total_stock": "8",
       "total_consumption": "7",
       "VAT": "YES",
       "price_lbp": "240,000",
@@ -4424,7 +4424,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "5",
           "consumption": "6"
         }
       },
@@ -4434,9 +4434,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "3",
-      "cost_ttc": "2.2866",
-      "cost_ht": "2.0600",
+      "totalStock": "8",
+      "cost_ttc": 2.2866000000000004,
+      "cost_ht": 2.06,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1783412095903",
@@ -4455,6 +4455,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "BAKERY",
       "sub": "BAKERY"
     },
@@ -4469,9 +4470,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "5",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "5",
       "consumption_in_medawar_branch": "5",
-      "total_stock": "5",
+      "total_stock": "10",
       "total_consumption": "6",
       "VAT": "YES",
       "price_lbp": "230,000",
@@ -4487,7 +4488,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "5",
           "consumption": "5"
         }
       },
@@ -4497,9 +4498,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "5",
-      "cost_ttc": "2.1867",
-      "cost_ht": "1.9700",
+      "totalStock": "10",
+      "cost_ttc": 2.1867,
+      "cost_ht": 1.97,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1779794752131",
@@ -4518,6 +4519,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "BAKERY",
       "sub": "BAKERY"
     },
@@ -31247,6 +31249,6 @@
       "subCategory": "cake"
     }
   ],
-  "updatedAt": "2026-12-10T05:02:24.564674Z",
+  "updatedAt": "2026-12-10T06:00:00.314974Z",
   "source": "sql-relay-web"
 }
