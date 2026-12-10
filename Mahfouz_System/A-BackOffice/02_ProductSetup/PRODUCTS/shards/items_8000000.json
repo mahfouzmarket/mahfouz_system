@@ -2421,19 +2421,19 @@
       "secondBarcode": "",
       "barcodes": "",
       "Product Description": "DRAGEE RAISIN NT 100 GR",
-      "product_description": "DRAGEE RAISIN NT 100G",
-      "description": "DRAGEE RAISIN NT 100G",
+      "product_description": "DRAGEE RAISIN NT 100 GR",
+      "description": "DRAGEE RAISIN NT 100 GR",
       "SUPPLIERS": "NOUNA'S FOOD",
       "supplier": "NOUNA'S FOOD",
       "unit": "",
       "category": "NOUNA'S FOOD",
-      "sub_category": "CHOCOLATE AND DRAGEE",
-      "subcategory": "CHOCOLATE AND DRAGEE",
+      "sub_category": "CHRISTMAS",
+      "subcategory": "CHRISTMAS",
       "price_lbp": "400,000",
       "priceLbp": 400000,
       "price_usd": "4.44",
       "cost": "3.78",
-      "cost_ht": "3.7778",
+      "cost_ht": "3.78",
       "costHtUsd": 3.7777777777777777,
       "cost_ht_usd": 3.7777777777777777,
       "cost_currency": "USD",
@@ -2447,8 +2447,8 @@
       "linked_profile_enabled": true,
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "8000080",
-      "linked_profile_category": "CHOCOLATE AND DRAGEE",
-      "linked_profile_sub_category": "CHOCOLATE AND DRAGÉE",
+      "linked_profile_category": "NOUNA'S FOOD",
+      "linked_profile_sub_category": "CHRISTMAS",
       "stock_in_nouna_branch": "7",
       "branches": {
         "Nouna": {
@@ -2483,8 +2483,20 @@
       "costTtcUsd": 3.7777777777777777,
       "cost_ttc_usd": 3.7777777777777777,
       "cost_vat_included": false,
-      "subCategory": "CHOCOLATE AND DRAGEE",
-      "sub": "CHOCOLATE AND DRAGEE"
+      "toters": {
+        "enabled": true,
+        "priceMultiplier": 0.999,
+        "priceUsd": 4.44,
+        "originalPriceLbpAtUpdate": 400000,
+        "fxAtUpdate": 90000.0,
+        "order": 146,
+        "category": "CHRISTMAS",
+        "addOns": "None",
+        "sourceTemplateName": "",
+        "updatedAtUtc": "2026-12-10T08:48:07.138771Z"
+      },
+      "subCategory": "CHRISTMAS",
+      "sub": "CHRISTMAS"
     },
     {
       "id": "8000087",
@@ -3528,9 +3540,9 @@
       "vat": "no",
       "price_lbp": "130,000",
       "cost": "1.23",
-      "total_stock": "15",
+      "total_stock": "14",
       "total_consumption": "33",
-      "stock_in_geitawi_branch": "7",
+      "stock_in_geitawi_branch": "6",
       "stock_in_medawar_branch": "0",
       "branches": {
         "geitawi": {
@@ -3551,7 +3563,7 @@
         },
         "Geitawi": {
           "consumption": "30",
-          "stock": "7"
+          "stock": "6"
         },
         "Nouna": {
           "stock": "8",
@@ -3592,7 +3604,7 @@
       "cost_ht_usd": 1.23,
       "cost_formula": "sale_price_usd_div_1.2",
       "cost_formula_applied_at_utc": "2026-05-13T07:29:23.147369Z",
-      "totalStock": "15",
+      "totalStock": "14",
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -5082,6 +5094,6 @@
       "sub": "SABLE AND PETIT FOUR"
     }
   ],
-  "updatedAt": "2026-12-10T08:28:41.335054Z",
+  "updatedAt": "2026-12-10T08:49:23.217039Z",
   "source": "sql-relay-web"
 }
