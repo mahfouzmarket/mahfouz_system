@@ -9944,8 +9944,8 @@
       "price_lbp": "900,000",
       "price_usd": "10.00",
       "cost": "8.00",
-      "cost_ttc": "8.8800",
-      "cost_ht": "8.0000",
+      "cost_ttc": 8.88,
+      "cost_ht": 8.0,
       "costTtcUsd": 8.88,
       "costHtUsd": 8.0,
       "cost_ht_usd": 8.0,
@@ -9956,9 +9956,12 @@
       "new_items": "x",
       "total_stock": "12",
       "totalStock": "12",
-      "stock_in_medawar_branch": "12",
+      "stock_in_medawar_branch": "0",
       "branches": {
         "Medawar": {
+          "stock": "0"
+        },
+        "Geitawi": {
           "stock": "12"
         }
       },
@@ -9966,12 +9969,13 @@
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID100164.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID100164.jpg",
       "image_updated_at_utc": "2026-12-11T09:31:30.918788Z",
+      "stock_in_geitawi_branch": "12",
       "subcategory": "prosecco",
       "subCategory": "prosecco",
       "sub": "prosecco",
       "vat": "yes"
     }
   ],
-  "updatedAt": "2026-12-11T09:31:30.918788Z",
+  "updatedAt": "2026-12-11T10:07:26.699643Z",
   "source": "sql-relay-web"
 }
