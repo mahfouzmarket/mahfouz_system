@@ -2740,26 +2740,26 @@
       "brand": "",
       "supplier": "PRODIGY SAL USD",
       "SUPPLIERS": "PRODIGY SAL USD",
-      "category": "FOOD",
-      "sub_category": "instant coffee",
-      "subcategory": "instant coffee",
-      "subCategory": "instant coffee",
+      "category": "COFFEE SHOP",
+      "sub_category": "espresso 1.7",
+      "subcategory": "espresso 1.7",
+      "subCategory": "espresso 1.7",
       "unit": "EACH",
       "VAT": "YES",
       "vat": "yes",
       "price_lbp": "3,370,000",
-      "cost": "26.94",
+      "cost": "28.35",
       "total_stock": "1",
       "total_consumption": "0.0",
-      "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "1",
+      "stock_in_geitawi_branch": "1",
+      "stock_in_medawar_branch": "0",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "0.0"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "0.0"
         },
         "geitawi": {
@@ -2792,7 +2792,7 @@
       "consumption_in_medawar_branch": "0.0",
       "stock_in_the_daily_market_branch": "0",
       "consumption_in_the_daily_market_branch": "0.0",
-      "sub": "instant coffee",
+      "sub": "espresso 1.7",
       "secondary_category": "",
       "secondary_subcategory": "",
       "secondary_sub_category": "",
@@ -2800,9 +2800,9 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "cost_ht": "26.9375",
+      "cost_ht": "28.3500",
       "costUsd": 28.52,
-      "cost_ht_usd": 26.9375,
+      "cost_ht_usd": 28.349999999999998,
       "cost_formula": "sale_price_usd_div_1.2",
       "cost_formula_applied_at_utc": "2026-05-13T07:29:23.147369Z",
       "arabic_name": "",
@@ -2818,17 +2818,26 @@
       "price_usd": "37.44",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID19567.jpg",
       "totalStock": "1",
-      "cost_ttc": "29.9006",
+      "cost_ttc": "31.4685",
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1778746768104",
       "latest_purchase_cost_date": "2026-05-14",
-      "costHtUsd": 26.9375,
-      "costTtcUsd": 29.900625,
+      "costHtUsd": 28.349999999999998,
+      "costTtcUsd": 31.4685,
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID19567.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID19567.jpg",
       "image_updated_at_utc": "2026-11-29T02:49:19.002200Z",
-      "cost_ttc_usd": 29.900625
+      "cost_ttc_usd": 31.4685,
+      "is_bulk": true,
+      "isBulk": true,
+      "ignore_stock": true,
+      "ignoreStock": true,
+      "bulk_parent_id": 644,
+      "bulkParentId": 644,
+      "bulk_qty": 135,
+      "bulkQty": 135,
+      "linked_bulk_stock_source": "parent:644/135"
     },
     {
       "id": "19568",
@@ -12019,11 +12028,11 @@
       "category": "CHI TAYIB",
       "sub_category": "Croissant",
       "offers": "0",
-      "stock_in_geitawi_branch": "16",
+      "stock_in_geitawi_branch": "15",
       "consumption_in_geitawi_branch": "212",
       "stock_in_medawar_branch": "7",
       "consumption_in_medawar_branch": "157",
-      "total_stock": "23",
+      "total_stock": "22",
       "total_consumption": "369",
       "VAT": "YES",
       "price_lbp": "75,000",
@@ -12035,7 +12044,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "16",
+          "stock": "15",
           "consumption": "212"
         },
         "Medawar": {
@@ -12053,7 +12062,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "23",
+      "totalStock": "22",
       "updatedAt": "2026-05-28T09:41:00",
       "cost_ttc": 0.8880000000000001,
       "cost_ht": 0.8,
@@ -18432,6 +18441,6 @@
       "totalStock": "0"
     }
   ],
-  "updatedAt": "2026-12-11T13:18:06.488636Z",
+  "updatedAt": "2026-12-11T13:24:05.034131Z",
   "source": "sql-relay-web"
 }
