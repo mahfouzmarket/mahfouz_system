@@ -1123,9 +1123,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "2",
-      "stock_in_medawar_branch": "6",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "6",
-      "total_stock": "7",
+      "total_stock": "13",
       "total_consumption": "8",
       "VAT": "YES",
       "price_lbp": "830,000",
@@ -1141,7 +1141,7 @@
           "consumption": "2"
         },
         "Medawar": {
-          "stock": "6",
+          "stock": "12",
           "consumption": "6"
         }
       },
@@ -1151,9 +1151,9 @@
       "vat": "yes",
       "barcode2": "4750021003578",
       "barcodes": "",
-      "totalStock": "7",
-      "cost_ttc": "7.3501",
-      "cost_ht": "6.6217",
+      "totalStock": "13",
+      "cost_ttc": 7.35005,
+      "cost_ht": 6.621666666666666,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1781254665029",
@@ -1172,6 +1172,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 7.35005,
+      "supplier_cost_currency": "USD",
       "subCategory": "Vodka",
       "sub": "Vodka"
     },
@@ -2708,9 +2709,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "3",
-      "stock_in_medawar_branch": "6",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "7",
+      "total_stock": "13",
       "total_consumption": "3",
       "VAT": "YES",
       "price_lbp": "1,150,000",
@@ -2726,7 +2727,7 @@
           "consumption": "3"
         },
         "Medawar": {
-          "stock": "6",
+          "stock": "12",
           "consumption": "0"
         }
       },
@@ -2736,7 +2737,7 @@
       "vat": "yes",
       "barcode2": "5010103800259",
       "barcodes": "",
-      "totalStock": "7",
+      "totalStock": "13",
       "cost_ttc": 9.900090000000002,
       "cost_ht": 8.919,
       "cost_currency": "USD",
@@ -3363,9 +3364,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "1",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "3",
+      "stock_in_medawar_branch": "9",
       "consumption_in_medawar_branch": "1",
-      "total_stock": "4",
+      "total_stock": "10",
       "total_consumption": "2",
       "VAT": "YES",
       "price_lbp": "1,155,000",
@@ -3385,15 +3386,15 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "3",
+          "stock": "9",
           "consumption": "1"
         }
       },
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "4",
-      "cost_ttc": "10.2640",
-      "cost_ht": "9.2468",
+      "totalStock": "10",
+      "cost_ttc": 10.263985,
+      "cost_ht": 9.246833333333333,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1778585143939",
@@ -3483,9 +3484,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "2",
       "consumption_in_geitawi_branch": "7",
-      "stock_in_medawar_branch": "2",
+      "stock_in_medawar_branch": "8",
       "consumption_in_medawar_branch": "6",
-      "total_stock": "4",
+      "total_stock": "10",
       "total_consumption": "13",
       "VAT": "YES",
       "price_lbp": "1,390,000",
@@ -3501,7 +3502,7 @@
           "consumption": "7"
         },
         "Medawar": {
-          "stock": "2",
+          "stock": "8",
           "consumption": "6"
         }
       },
@@ -3511,7 +3512,7 @@
       "vat": "yes",
       "barcode2": "5000267014005",
       "barcodes": "5000267014005",
-      "totalStock": "4",
+      "totalStock": "10",
       "cost_ttc": 12.827160000000001,
       "cost_ht": 11.556,
       "cost_currency": "USD",
@@ -4818,11 +4819,11 @@
       "category": "HOME USAGE",
       "sub_category": "GAS",
       "offers": "",
-      "stock_in_geitawi_branch": "13",
+      "stock_in_geitawi_branch": "12",
       "consumption_in_geitawi_branch": "98",
       "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "70",
-      "total_stock": "25",
+      "total_stock": "24",
       "total_consumption": "168",
       "VAT": "NO",
       "price_lbp": "1,760,000",
@@ -4834,7 +4835,7 @@
       "delivery_rules": "0.2",
       "branches": {
         "Geitawi": {
-          "stock": "13",
+          "stock": "12",
           "consumption": "98"
         },
         "Medawar": {
@@ -4861,7 +4862,7 @@
       "secondary_category": "",
       "secondary_subcategory": "",
       "secondary_sub_category": "",
-      "totalStock": "25",
+      "totalStock": "24",
       "arabic_name": "",
       "name_ar": "",
       "priceLbp": 1500000.0,
@@ -5385,6 +5386,6 @@
       "sub": "instant coffee"
     }
   ],
-  "updatedAt": "2026-12-11T12:15:45.426713Z",
+  "updatedAt": "2026-12-11T12:33:22.762391Z",
   "source": "sql-relay-web"
 }
