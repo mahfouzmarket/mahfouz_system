@@ -100,16 +100,16 @@
       "linked_profile_item_id": "90008",
       "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "CHRISTMAS",
-      "stock_in_nouna_branch": "21",
+      "stock_in_nouna_branch": "16",
       "branches": {
         "Nouna": {
-          "stock": "21"
+          "stock": "16"
         },
         "Firas": {
           "stock": "6"
         },
         "Geitawi": {
-          "stock": "0"
+          "stock": "5"
         },
         "Medawar": {
           "stock": "0"
@@ -144,9 +144,9 @@
       "cost_vat_included": false,
       "new_items": "",
       "stock_in_firas_branch": "6",
+      "stock_in_geitawi_branch": "5",
       "subCategory": "CHRISTMAS",
       "sub": "CHRISTMAS",
-      "stock_in_geitawi_branch": "0",
       "stock_in_medawar_branch": "0"
     },
     {
@@ -2735,7 +2735,7 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "DESSERT CUPS",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "4",
       "consumption_in_geitawi_branch": "38",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "8",
@@ -2751,7 +2751,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "4",
           "consumption": "38"
         },
         "Medawar": {
@@ -2759,7 +2759,7 @@
           "consumption": "8"
         },
         "Nouna": {
-          "stock": "3",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -2786,7 +2786,7 @@
       "description": "CUSTARD MIX",
       "expiryDays": 10,
       "subCategory": "DESSERT CUPS",
-      "stock_in_nouna_branch": "3",
+      "stock_in_nouna_branch": "-1",
       "consumption_in_nouna_branch": "0",
       "cost_ttc": "1.7000",
       "cost_currency": "USD",
@@ -6039,7 +6039,7 @@
       "cost": "21.25",
       "total_stock": "5",
       "total_consumption": "0.0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "1",
       "stock_in_medawar_branch": "0",
       "branches": {
         "geitawi": {
@@ -6060,10 +6060,10 @@
         },
         "Geitawi": {
           "consumption": "0.0",
-          "stock": "0"
+          "stock": "1"
         },
         "Nouna": {
-          "stock": "5",
+          "stock": "4",
           "consumption": "0"
         },
         "Firas": {
@@ -6120,7 +6120,7 @@
       "linked_profile_item_id": "90119",
       "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "CHOCOLATE AND DRAGEE",
-      "stock_in_nouna_branch": "5",
+      "stock_in_nouna_branch": "4",
       "priceLbp": 2250000,
       "stock_in_firas_branch": "0",
       "cost_ttc": "17.0000",
@@ -11747,6 +11747,6 @@
       "subCategory": "EASTER"
     }
   ],
-  "updatedAt": "2026-12-13T15:37:12.400108Z",
+  "updatedAt": "2026-12-13T15:59:07.458662Z",
   "source": "sql-relay-web"
 }
