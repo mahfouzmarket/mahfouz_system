@@ -5417,7 +5417,7 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "9",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "1",
       "consumption_in_medawar_branch": "7",
       "total_stock": "3",
       "total_consumption": "16",
@@ -5435,11 +5435,11 @@
           "consumption": "9"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "7"
         },
         "Nouna": {
-          "stock": "3",
+          "stock": "2",
           "consumption": "0"
         },
         "Firas": {
@@ -5465,7 +5465,7 @@
       "subcategory": "SANDWICHES",
       "vat": "no",
       "totalStock": "3",
-      "stock_in_nouna_branch": "3",
+      "stock_in_nouna_branch": "2",
       "consumption_in_nouna_branch": "0",
       "cost_ttc": "5.1944",
       "cost_currency": "USD",
@@ -5588,9 +5588,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "10",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "1",
       "consumption_in_medawar_branch": "12",
-      "total_stock": "1",
+      "total_stock": "0",
       "total_consumption": "22",
       "VAT": "NO",
       "price_lbp": "450,000",
@@ -5606,11 +5606,11 @@
           "consumption": "10"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "12"
         },
         "Nouna": {
-          "stock": "1",
+          "stock": "-1",
           "consumption": "0"
         },
         "Firas": {
@@ -5635,8 +5635,8 @@
       "name": "TURKEY AND CHEESE WHITE",
       "subcategory": "SANDWICHES",
       "vat": "no",
-      "totalStock": "1",
-      "stock_in_nouna_branch": "1",
+      "totalStock": "0",
+      "stock_in_nouna_branch": "-1",
       "consumption_in_nouna_branch": "0",
       "cost_ttc": 4.25,
       "cost_currency": "USD",
@@ -7362,7 +7362,7 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "8",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "1",
       "consumption_in_medawar_branch": "4",
       "total_stock": "1",
       "total_consumption": "12",
@@ -7380,11 +7380,11 @@
           "consumption": "8"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "4"
         },
         "Nouna": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "0"
         },
         "Firas": {
@@ -7415,7 +7415,7 @@
       "description": "GREEK SALAD",
       "expiryDays": 4,
       "subCategory": "SALAD",
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "0",
       "cost_ttc": "4.0000",
       "cost_currency": "USD",
       "cost_vat_included": false,
@@ -7450,7 +7450,7 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "8",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "1",
       "consumption_in_medawar_branch": "2",
       "total_stock": "1",
       "total_consumption": "23",
@@ -7468,11 +7468,11 @@
           "consumption": "8"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "1",
           "consumption": "2"
         },
         "Nouna": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "13"
         },
         "Firas": {
@@ -7498,7 +7498,7 @@
       "subcategory": "SALAD",
       "vat": "no",
       "totalStock": "1",
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "0",
       "product_setup_restored_at_utc": "2026-07-01T08:36:40.4873645Z",
       "product_setup_restore_reason": "restore_crab_salad_2701094_20260701",
       "description": "CRAB SALAD",
@@ -9716,6 +9716,6 @@
       "subCategory": "SANDWICHES"
     }
   ],
-  "updatedAt": "2026-12-14T08:14:10.146735Z",
+  "updatedAt": "2026-12-14T08:20:41.492465Z",
   "source": "sql-relay-web"
 }
