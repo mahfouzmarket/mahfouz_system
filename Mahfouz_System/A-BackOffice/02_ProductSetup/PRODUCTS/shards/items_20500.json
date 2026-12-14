@@ -9258,9 +9258,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "-1",
       "consumption_in_medawar_branch": "18",
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "18",
       "VAT": "NO",
       "price_lbp": "50,000",
@@ -9276,7 +9276,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "18"
         }
       },
@@ -9297,7 +9297,7 @@
       "name": "NA3NA3",
       "subcategory": "VEGETABLES",
       "vat": "no",
-      "totalStock": "0",
+      "totalStock": "-1",
       "arabic_name": "نعنع",
       "name_ar": "نعنع",
       "description_ar": "نعنع",
@@ -19772,11 +19772,11 @@
       "category": "CHI TAYIB",
       "sub_category": "Wafers",
       "offers": "0",
-      "stock_in_geitawi_branch": "23",
+      "stock_in_geitawi_branch": "22",
       "consumption_in_geitawi_branch": "35",
       "stock_in_medawar_branch": "20",
       "consumption_in_medawar_branch": "39",
-      "total_stock": "43",
+      "total_stock": "42",
       "total_consumption": "74",
       "VAT": "YES",
       "price_lbp": "100,000",
@@ -19788,7 +19788,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "23",
+          "stock": "22",
           "consumption": "35"
         },
         "Medawar": {
@@ -19802,7 +19802,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "43",
+      "totalStock": "42",
       "cost_ttc": 0.8510000000000001,
       "cost_ht": 0.7666666666666667,
       "cost_currency": "USD",
@@ -20890,11 +20890,11 @@
       "category": "CHI TAYIB",
       "sub_category": "Wafers",
       "offers": "0",
-      "stock_in_geitawi_branch": "1",
+      "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "8",
       "stock_in_medawar_branch": "2",
       "consumption_in_medawar_branch": "9",
-      "total_stock": "3",
+      "total_stock": "2",
       "total_consumption": "17",
       "VAT": "YES",
       "price_lbp": "180,000",
@@ -20906,7 +20906,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "8"
         },
         "Medawar": {
@@ -20922,7 +20922,7 @@
       "name": "ULKER RULOKAT CAN 170 G",
       "subcategory": "Wafers",
       "vat": "yes",
-      "totalStock": "3",
+      "totalStock": "2",
       "cost_ttc": "1.3750",
       "cost_ht": "1.2388",
       "cost_currency": "USD",
@@ -31653,6 +31653,6 @@
       "sub": "DAIRY PRODUCTS"
     }
   ],
-  "updatedAt": "2026-12-14T12:40:17.965979Z",
+  "updatedAt": "2026-12-14T13:34:11.018586Z",
   "source": "sql-relay-web"
 }
