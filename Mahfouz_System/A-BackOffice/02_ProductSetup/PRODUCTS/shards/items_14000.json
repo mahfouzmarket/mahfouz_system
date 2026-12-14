@@ -2675,14 +2675,14 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "7",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "8",
-      "total_stock": "0",
+      "total_stock": "12",
       "total_consumption": "15",
       "VAT": "NO",
       "price_lbp": "360,000",
       "price_usd": "4.00",
-      "cost": "3.25",
+      "cost": "3.45",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID14153.jpg",
       "new_items": "",
       "manual": "",
@@ -2693,7 +2693,7 @@
           "consumption": "7"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "12",
           "consumption": "8"
         }
       },
@@ -2703,9 +2703,9 @@
       "vat": "no",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "3.2500",
-      "cost_ht": "3.2500",
+      "totalStock": "12",
+      "cost_ttc": 3.4499999999999997,
+      "cost_ht": 3.4499999999999997,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1781684683323",
@@ -2720,10 +2720,11 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "costTtcUsd": 3.25,
-      "costHtUsd": 3.25,
-      "cost_ht_usd": 3.25,
-      "cost_ttc_usd": 3.25,
+      "costTtcUsd": 3.4499999999999997,
+      "costHtUsd": 3.4499999999999997,
+      "cost_ht_usd": 3.4499999999999997,
+      "cost_ttc_usd": 3.4499999999999997,
+      "supplier_cost_currency": "USD",
       "subCategory": "PROCESSED CHEESE",
       "sub": "PROCESSED CHEESE"
     },
@@ -3978,11 +3979,11 @@
       "category": "CHIPS",
       "sub_category": "PRINGLES",
       "offers": "0",
-      "stock_in_geitawi_branch": "4",
+      "stock_in_geitawi_branch": "7",
       "consumption_in_geitawi_branch": "12",
-      "stock_in_medawar_branch": "8",
+      "stock_in_medawar_branch": "24",
       "consumption_in_medawar_branch": "12",
-      "total_stock": "12",
+      "total_stock": "31",
       "total_consumption": "24",
       "VAT": "YES",
       "price_lbp": "225,000",
@@ -3994,11 +3995,11 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "4",
+          "stock": "7",
           "consumption": "12"
         },
         "Medawar": {
-          "stock": "8",
+          "stock": "24",
           "consumption": "12"
         }
       },
@@ -4008,7 +4009,7 @@
       "vat": "yes",
       "barcode2": "5053990127740",
       "barcodes": "",
-      "totalStock": "12",
+      "totalStock": "31",
       "cost_ttc": 1.9536000000000002,
       "cost_ht": 1.76,
       "cost_currency": "USD",
@@ -4042,11 +4043,11 @@
       "category": "CHI TAYIB",
       "sub_category": "Croissant",
       "offers": "0",
-      "stock_in_geitawi_branch": "3",
+      "stock_in_geitawi_branch": "27",
       "consumption_in_geitawi_branch": "34",
-      "stock_in_medawar_branch": "21",
+      "stock_in_medawar_branch": "45",
       "consumption_in_medawar_branch": "22",
-      "total_stock": "24",
+      "total_stock": "72",
       "total_consumption": "56",
       "VAT": "YES",
       "price_lbp": "50,000",
@@ -4058,11 +4059,11 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "3",
+          "stock": "27",
           "consumption": "34"
         },
         "Medawar": {
-          "stock": "21",
+          "stock": "45",
           "consumption": "22"
         }
       },
@@ -4072,7 +4073,7 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "24",
+      "totalStock": "72",
       "cost_ttc": 0.41463125,
       "cost_ht": 0.37354166666666666,
       "cost_currency": "USD",
@@ -8579,6 +8580,6 @@
       "sub": "TRASH BAGS"
     }
   ],
-  "updatedAt": "2026-12-14T18:04:06.977573Z",
+  "updatedAt": "2026-12-14T18:41:01.806145Z",
   "source": "sql-relay-web"
 }
