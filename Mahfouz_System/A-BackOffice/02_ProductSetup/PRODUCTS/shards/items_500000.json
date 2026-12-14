@@ -7161,8 +7161,8 @@
       "price_lbp": "225,000",
       "price_usd": "2.50",
       "cost": "1.80",
-      "cost_ttc": "1.9980",
-      "cost_ht": "1.8000",
+      "cost_ttc": 1.9980000000000002,
+      "cost_ht": 1.8,
       "costTtcUsd": 1.9980000000000002,
       "costHtUsd": 1.8,
       "cost_ht_usd": 1.8,
@@ -7171,15 +7171,21 @@
       "cost_vat_included": true,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID500140.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "6",
+      "totalStock": "6",
+      "stock_in_geitawi_branch": "6",
+      "branches": {
+        "Geitawi": {
+          "stock": "6"
+        }
+      },
+      "supplier_cost_currency": "USD",
       "subcategory": "DAIRY PRODUCTS",
       "subCategory": "DAIRY PRODUCTS",
       "sub": "DAIRY PRODUCTS",
-      "vat": "yes",
-      "branches": {}
+      "vat": "yes"
     }
   ],
-  "updatedAt": "2026-12-14T09:32:39.074048Z",
+  "updatedAt": "2026-12-14T09:41:31.705513Z",
   "source": "sql-relay-web"
 }
