@@ -1045,9 +1045,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "12",
       "consumption_in_medawar_branch": "3",
-      "total_stock": "0",
+      "total_stock": "12",
       "total_consumption": "4",
       "VAT": "YES",
       "price_lbp": "500,000",
@@ -1063,7 +1063,7 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "12",
           "consumption": "3"
         }
       },
@@ -1073,13 +1073,13 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
+      "totalStock": "12",
       "priceLbp": 450000.0,
       "priceUsd": 5.0,
-      "cost_ttc": "4.5510",
-      "cost_ht": "4.1000",
+      "cost_ttc": 4.1,
+      "cost_ht": 4.1,
       "cost_currency": "USD",
-      "cost_vat_included": true,
+      "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1781505664666",
       "latest_purchase_cost_date": "2026-06-15",
       "supplier_cost_currency": "LBP",
@@ -1094,10 +1094,10 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
-      "costTtcUsd": 4.551,
+      "costTtcUsd": 4.1,
       "costHtUsd": 4.1,
       "cost_ht_usd": 4.1,
-      "cost_ttc_usd": 4.551,
+      "cost_ttc_usd": 4.1,
       "subCategory": "instant coffee",
       "sub": "instant coffee"
     },
@@ -1292,6 +1292,6 @@
       "sub": "BAKING & COOKING"
     }
   ],
-  "updatedAt": "2026-12-14T07:21:42.119529Z",
+  "updatedAt": "2026-12-14T14:01:39.366265Z",
   "source": "sql-relay-web"
 }
