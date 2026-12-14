@@ -9921,12 +9921,12 @@
       "unit": "kg",
       "VAT": "NO",
       "vat": "no",
-      "price_lbp": "300,000",
+      "price_lbp": "150,000",
       "cost": "2.78",
-      "total_stock": "0",
+      "total_stock": "6",
       "total_consumption": "0.0",
-      "stock_in_geitawi_branch": "0.0",
-      "stock_in_medawar_branch": "0.0",
+      "stock_in_geitawi_branch": "1.16",
+      "stock_in_medawar_branch": "4.84",
       "branches": {
         "geitawi": {
           "stock": "0.0",
@@ -9941,11 +9941,12 @@
           "consumption": "0.0"
         },
         "Medawar": {
-          "stock": "0.0",
+          "stock": "4.84",
           "consumption": "0.0"
         },
         "Geitawi": {
-          "consumption": "0.0"
+          "consumption": "0.0",
+          "stock": "1.16"
         }
       },
       "created_by_user_code": "1",
@@ -9973,7 +9974,7 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "cost_ht": "2.78",
+      "cost_ht": "2.7800",
       "costUsd": 2.78,
       "cost_ht_usd": 2.78,
       "cost_formula": "sale_price_usd_div_1.2",
@@ -9984,18 +9985,22 @@
       "expiry_days": "0",
       "non_stockable": false,
       "nonStockable": false,
-      "price_usd": "3.33",
+      "price_usd": "1.67",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20658.jpg",
-      "totalStock": "0",
-      "scale_item_enabled": false,
-      "scaleItemEnabled": false,
-      "scale_code": "",
-      "scaleCode": "",
-      "scale_plu": 0,
-      "scalePlu": 0,
+      "totalStock": "6",
+      "scale_item_enabled": true,
+      "scaleItemEnabled": true,
+      "scale_code": "7100021",
+      "scaleCode": "7100021",
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20658.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20658.jpg",
-      "image_updated_at_utc": "2026-11-17T22:56:55.938875Z"
+      "image_updated_at_utc": "2026-11-17T22:56:55.938875Z",
+      "cost_ttc": "2.7800",
+      "costTtcUsd": 2.78,
+      "costHtUsd": 2.78,
+      "cost_ttc_usd": 2.78,
+      "cost_currency": "USD",
+      "cost_vat_included": false
     },
     {
       "id": "20659",
@@ -10008,9 +10013,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0.0",
       "consumption_in_geitawi_branch": "0.0",
-      "stock_in_medawar_branch": "7.1",
+      "stock_in_medawar_branch": "5.9",
       "consumption_in_medawar_branch": "0.0",
-      "total_stock": "7.1",
+      "total_stock": "5.9",
       "total_consumption": "0.0",
       "VAT": "NO",
       "price_lbp": "150,000",
@@ -10026,7 +10031,7 @@
           "consumption": "0.0"
         },
         "Medawar": {
-          "stock": "7.1",
+          "stock": "5.9",
           "consumption": "0.0"
         }
       },
@@ -10052,7 +10057,7 @@
       "description_ar": "شمندر",
       "non_stockable": false,
       "nonStockable": false,
-      "totalStock": "7.1",
+      "totalStock": "5.9",
       "cost_ttc": 1.1111111111111112,
       "cost_currency": "USD",
       "cost_vat_included": false,
@@ -31648,6 +31653,6 @@
       "sub": "DAIRY PRODUCTS"
     }
   ],
-  "updatedAt": "2026-12-14T11:51:35.175680Z",
+  "updatedAt": "2026-12-14T12:03:46.746373Z",
   "source": "sql-relay-web"
 }
