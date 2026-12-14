@@ -5867,9 +5867,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "-1",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "0",
       "VAT": "YES",
       "price_lbp": "265,000",
@@ -5889,13 +5889,13 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         }
       },
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
+      "totalStock": "-1",
       "cost_ttc": 2.0535,
       "cost_ht": 1.85,
       "cost_currency": "USD",
@@ -6317,9 +6317,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "3",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "1",
+      "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "2",
-      "total_stock": "4",
+      "total_stock": "3",
       "total_consumption": "2",
       "VAT": "YES",
       "price_lbp": "290,000",
@@ -6335,7 +6335,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "2"
         }
       },
@@ -6354,7 +6354,7 @@
       "costHtUsd": 2.27,
       "cost_ht_usd": 2.27,
       "costTtcUsd": 2.5197000000000003,
-      "totalStock": "4",
+      "totalStock": "3",
       "cost_ttc_usd": 2.5197000000000003,
       "arabic_name": "",
       "name_ar": "",
@@ -8163,6 +8163,6 @@
       "subCategory": "arak"
     }
   ],
-  "updatedAt": "2026-12-14T13:33:40.117747Z",
+  "updatedAt": "2026-12-14T14:03:14.478746Z",
   "source": "sql-relay-web"
 }
