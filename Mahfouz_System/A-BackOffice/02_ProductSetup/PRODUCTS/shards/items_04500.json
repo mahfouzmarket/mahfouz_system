@@ -697,9 +697,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "29",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "16",
       "consumption_in_medawar_branch": "12",
-      "total_stock": "0",
+      "total_stock": "16",
       "total_consumption": "41",
       "VAT": "YES",
       "price_lbp": "60,000",
@@ -715,7 +715,7 @@
           "consumption": "29"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "16",
           "consumption": "12"
         }
       },
@@ -725,9 +725,9 @@
       "vat": "yes",
       "barcode2": "",
       "barcodes": "",
-      "totalStock": "0",
-      "cost_ttc": "0.4163",
-      "cost_ht": "0.3750",
+      "totalStock": "16",
+      "cost_ttc": 0.41625,
+      "cost_ht": 0.375,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1779172884910",
@@ -746,6 +746,7 @@
       "scaleItemEnabled": false,
       "scale_code": "",
       "scaleCode": "",
+      "supplier_cost_currency": "USD",
       "subCategory": "sweets",
       "sub": "sweets"
     },
@@ -2244,6 +2245,6 @@
       "sub": "Cookies"
     }
   ],
-  "updatedAt": "2026-12-15T09:24:05.488561Z",
+  "updatedAt": "2026-12-15T09:30:32.682008Z",
   "source": "sql-relay-web"
 }
