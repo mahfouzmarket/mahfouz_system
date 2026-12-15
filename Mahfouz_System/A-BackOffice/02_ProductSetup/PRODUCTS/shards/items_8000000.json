@@ -487,8 +487,8 @@
       "secondBarcode": "",
       "barcodes": "",
       "Product Description": "SABLE CHOCO NT 500 GR",
-      "product_description": "SABLE CHOCO NT  500G",
-      "description": "SABLE CHOCO NT  500G",
+      "product_description": "SABLE CHOCO NT 500 GR",
+      "description": "SABLE CHOCO NT 500 GR",
       "SUPPLIERS": "NOUNA'S FOOD",
       "supplier": "NOUNA'S FOOD",
       "unit": "",
@@ -499,7 +499,7 @@
       "priceLbp": 900000,
       "price_usd": "10.00",
       "cost": "8.00",
-      "cost_ht": "8.0000",
+      "cost_ht": "8.00",
       "costHtUsd": 8.0,
       "cost_ht_usd": 8.0,
       "cost_currency": "USD",
@@ -514,12 +514,12 @@
       "linked_profile_enabled": true,
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "8000017",
-      "linked_profile_category": "SABLE AND PETIT FOUR",
+      "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "SABLE AND PETIT FOUR",
-      "stock_in_nouna_branch": "0",
+      "stock_in_nouna_branch": "1",
       "branches": {
         "Nouna": {
-          "stock": "0"
+          "stock": "1"
         },
         "Firas": {
           "stock": "0"
@@ -531,8 +531,8 @@
           "stock": "0"
         }
       },
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "1",
+      "totalStock": "1",
       "stock_in_firas_branch": "0",
       "stock_in_medawar_branch": "0",
       "stock_in_geitawi_branch": "0",
@@ -549,6 +549,19 @@
       "costTtcUsd": 8.0,
       "cost_ttc_usd": 8.0,
       "cost_vat_included": false,
+      "toters": {
+        "enabled": true,
+        "order": 22,
+        "priceMultiplier": 1.0,
+        "priceUsd": 10.0,
+        "originalPriceLbpAtUpdate": 900000,
+        "fxAtUpdate": 90000.0,
+        "category": "Sablé",
+        "addOns": "None",
+        "sourceTemplateName": "Chocolate Sablé Box 500 g",
+        "updatedAtUtc": "2026-12-15T11:48:14.470977Z",
+        "updatedBy": "2"
+      },
       "subCategory": "SABLE AND PETIT FOUR",
       "sub": "SABLE AND PETIT FOUR"
     },
@@ -5094,6 +5107,6 @@
       "sub": "SABLE AND PETIT FOUR"
     }
   ],
-  "updatedAt": "2026-12-15T11:37:07.450641Z",
+  "updatedAt": "2026-12-15T11:48:47.051883Z",
   "source": "sql-relay-web"
 }
