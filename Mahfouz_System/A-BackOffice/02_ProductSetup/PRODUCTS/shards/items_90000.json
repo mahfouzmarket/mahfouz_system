@@ -5519,8 +5519,8 @@
       "secondBarcode": "",
       "barcodes": "",
       "Product Description": "SABLE MIX 1 KG",
-      "product_description": "SABLE MIX 1kg",
-      "description": "SABLE MIX 1kg",
+      "product_description": "SABLE MIX 1 KG",
+      "description": "SABLE MIX 1 KG",
       "SUPPLIERS": "NOUNA'S FOOD",
       "supplier": "NOUNA'S FOOD",
       "unit": "-",
@@ -5531,7 +5531,7 @@
       "priceLbp": 1800000,
       "price_usd": "20.00",
       "cost": "16.00",
-      "cost_ht": "16.0000",
+      "cost_ht": "16.00",
       "VAT": "NO",
       "vat": "no",
       "expiry_days": "60",
@@ -5541,12 +5541,12 @@
       "linked_profile_enabled": true,
       "linked_profile_repo_root": "Nounas_Food",
       "linked_profile_item_id": "90114",
-      "linked_profile_category": "SABLE AND PETIT FOUR",
+      "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "SABLE AND PETIT FOUR",
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "2",
       "branches": {
         "Nouna": {
-          "stock": "1"
+          "stock": "2"
         },
         "Firas": {
           "stock": "0"
@@ -5558,8 +5558,8 @@
           "stock": "0"
         }
       },
-      "total_stock": "1",
-      "totalStock": "1",
+      "total_stock": "2",
+      "totalStock": "2",
       "stock_in_firas_branch": "0",
       "stock_in_medawar_branch": "0",
       "stock_in_geitawi_branch": "0",
@@ -5581,6 +5581,18 @@
       "cost_currency": "USD",
       "cost_vat_included": false,
       "new_items": "",
+      "toters": {
+        "enabled": true,
+        "order": 25,
+        "priceMultiplier": 1.0,
+        "priceUsd": 20.0,
+        "originalPriceLbpAtUpdate": 1800000,
+        "fxAtUpdate": 90000.0,
+        "category": "Sablé",
+        "addOns": "None",
+        "sourceTemplateName": "Sablé Mix Box 1 kg",
+        "updatedAtUtc": "2026-12-15T11:44:37.307698Z"
+      },
       "subCategory": "SABLE AND PETIT FOUR",
       "sub": "SABLE AND PETIT FOUR"
     },
@@ -11747,6 +11759,6 @@
       "subCategory": "EASTER"
     }
   ],
-  "updatedAt": "2026-12-15T11:37:27.244065Z",
+  "updatedAt": "2026-12-15T11:44:44.746157Z",
   "source": "sql-relay-web"
 }
