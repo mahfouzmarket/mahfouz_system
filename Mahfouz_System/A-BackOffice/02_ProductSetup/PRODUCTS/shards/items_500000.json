@@ -3364,15 +3364,15 @@
       "expiry_days": "0",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "18",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "24",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "24",
       "total_consumption": "18",
       "VAT": "YES",
       "price_lbp": "65,000",
       "price_usd": "0.72",
       "cost": "0.48",
-      "cost_ht": 0.48106657355679705,
+      "cost_ht": 0.4783939814814815,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID500074.jpg",
       "arabic_name": "",
       "name_ar": "",
@@ -3390,7 +3390,7 @@
           "consumption": "18"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "24",
           "consumption": "0"
         }
       },
@@ -3400,14 +3400,18 @@
       "supplier": "PEPSI LBP",
       "subcategory": "COLD DRINKS",
       "vat": "yes",
-      "totalStock": "0",
-      "cost_ttc": 0.5339838966480448,
+      "totalStock": "24",
+      "cost_ttc": 0.5310173194444445,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1782629746268",
       "latest_purchase_cost_date": "2026-06-28",
       "supplier_cost_currency": "LBP",
       "lbp_tag_usd_cost_repair": "2026-11-14",
+      "costTtcUsd": 0.5310173194444445,
+      "cost_ttc_usd": 0.5310173194444445,
+      "costHtUsd": 0.4783939814814815,
+      "cost_ht_usd": 0.4783939814814815,
       "subCategory": "COLD DRINKS",
       "sub": "COLD DRINKS"
     },
@@ -7187,6 +7191,6 @@
       "vat": "yes"
     }
   ],
-  "updatedAt": "2026-12-15T06:44:49.649584Z",
+  "updatedAt": "2026-12-15T07:04:28.576976Z",
   "source": "sql-relay-web"
 }
