@@ -1483,9 +1483,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "5",
       "consumption_in_geitawi_branch": "10",
-      "stock_in_medawar_branch": "16",
+      "stock_in_medawar_branch": "36",
       "consumption_in_medawar_branch": "2",
-      "total_stock": "21",
+      "total_stock": "41",
       "total_consumption": "12",
       "VAT": "NO",
       "price_lbp": "150,000",
@@ -1501,7 +1501,7 @@
           "consumption": "10"
         },
         "Medawar": {
-          "stock": "16",
+          "stock": "36",
           "consumption": "2"
         }
       },
@@ -1511,9 +1511,9 @@
       "vat": "no",
       "barcode2": "6217000144083",
       "barcodes": "",
-      "totalStock": "21",
-      "cost_ttc": "1.3000",
-      "cost_ht": "1.3000",
+      "totalStock": "41",
+      "cost_ttc": 1.3,
+      "cost_ht": 1.3,
       "cost_currency": "USD",
       "cost_vat_included": false,
       "latest_purchase_cost_doc_id": "P1781684683323",
@@ -1532,6 +1532,7 @@
       "scale_code": "",
       "scaleCode": "",
       "cost_ttc_usd": 1.3,
+      "supplier_cost_currency": "USD",
       "subCategory": "TEA",
       "sub": "TEA"
     },
@@ -2905,6 +2906,6 @@
       "subCategory": "DAIRY PRODUCTS"
     }
   ],
-  "updatedAt": "2026-12-15T08:50:14.109255Z",
+  "updatedAt": "2026-12-15T09:30:32.682008Z",
   "source": "sql-relay-web"
 }
