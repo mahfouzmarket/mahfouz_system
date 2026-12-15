@@ -4014,26 +4014,44 @@
       "scaleCode": "",
       "price_lbp": "5,900,000",
       "price_usd": "65.56",
-      "cost": "0.16",
-      "cost_ttc": "0.1733",
-      "cost_ht": "0.1562",
-      "costTtcUsd": 0.17334500000000003,
-      "costHtUsd": 0.15616666666666668,
-      "cost_ht_usd": 0.15616666666666668,
-      "cost_ttc_usd": 0.17334500000000003,
+      "cost": "4.69",
+      "cost_ttc": "5.2004",
+      "cost_ht": "4.6850",
+      "costTtcUsd": 5.200350000000001,
+      "costHtUsd": 4.6850000000000005,
+      "cost_ht_usd": 4.6850000000000005,
+      "cost_ttc_usd": 5.200350000000001,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301571.jpg",
       "new_items": "x",
-      "total_stock": "0",
-      "totalStock": "0",
+      "total_stock": "8",
+      "totalStock": "8",
+      "is_bulk": true,
+      "isBulk": true,
+      "ignore_stock": true,
+      "ignoreStock": true,
+      "bulk_parent_id": 13136,
+      "bulkParentId": 13136,
+      "bulk_qty": 30,
+      "bulkQty": 30,
       "subcategory": "instant coffee",
       "subCategory": "instant coffee",
       "sub": "instant coffee",
       "vat": "yes",
-      "branches": {}
+      "branches": {
+        "Geitawi": {
+          "stock": "5"
+        },
+        "Medawar": {
+          "stock": "3"
+        }
+      },
+      "stock_in_geitawi_branch": "5",
+      "stock_in_medawar_branch": "3",
+      "linked_bulk_stock_source": "parent:13136/30"
     }
   ],
-  "updatedAt": "2026-12-15T18:21:15.057105Z",
+  "updatedAt": "2026-12-15T18:24:55.855097Z",
   "source": "sql-relay-web"
 }
