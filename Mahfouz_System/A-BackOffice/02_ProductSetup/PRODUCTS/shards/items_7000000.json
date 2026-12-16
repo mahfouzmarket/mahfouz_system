@@ -5539,9 +5539,9 @@
       "category": "NOUNA'S FOOD",
       "sub_category": "CHRISTMAS",
       "subcategory": "CHRISTMAS",
-      "price_lbp": "900,000",
-      "priceLbp": 900000,
-      "price_usd": "10.00",
+      "price_lbp": "800,000",
+      "priceLbp": 800000,
+      "price_usd": "8.89",
       "cost": "7.56",
       "cost_ht": "7.56",
       "costHtUsd": 7.555555555555555,
@@ -5576,14 +5576,14 @@
       "toters": {
         "enabled": true,
         "priceMultiplier": 1.000125,
-        "priceUsd": 10.0,
-        "originalPriceLbpAtUpdate": 900000,
+        "priceUsd": 8.89,
+        "originalPriceLbpAtUpdate": 800000,
         "fxAtUpdate": 90000.0,
         "order": 82,
         "category": "ARRANGEMENT",
         "addOns": "None",
         "sourceTemplateName": "",
-        "updatedAtUtc": "2026-12-16T10:04:29.167524Z"
+        "updatedAtUtc": "2026-12-16T10:27:40.880565Z"
       },
       "stock_in_medawar_branch": "1",
       "arabic_name": "",
@@ -8451,11 +8451,11 @@
       "linked_profile_item_id": "7000194",
       "linked_profile_category": "NOUNA'S FOOD",
       "linked_profile_sub_category": "CHOCOLATE AND DRAGEE",
-      "subCategory": "CHOCOLATE AND DRAGEE",
-      "sub": "CHOCOLATE AND DRAGEE",
-      "stock_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "0",
+      "stock_in_nouna_branch": "2",
       "branches": {
+        "Nouna": {
+          "stock": "2"
+        },
         "Geitawi": {
           "stock": "0"
         },
@@ -8463,10 +8463,14 @@
           "stock": "0"
         }
       },
-      "total_stock": "0",
-      "totalStock": "0"
+      "total_stock": "2",
+      "totalStock": "2",
+      "subCategory": "CHOCOLATE AND DRAGEE",
+      "sub": "CHOCOLATE AND DRAGEE",
+      "stock_in_geitawi_branch": "0",
+      "stock_in_medawar_branch": "0"
     }
   ],
-  "updatedAt": "2026-12-16T10:21:39.664576Z",
+  "updatedAt": "2026-12-16T10:29:18.175466Z",
   "source": "sql-relay-web"
 }
