@@ -13146,14 +13146,14 @@
       "linked_profile_item_id": "",
       "linked_profile_category": "",
       "linked_profile_sub_category": "",
-      "cost": "1.50",
+      "cost": "1.40",
       "Product Description": "SASSINE BAKERY KAAK LONG 350 GR",
       "SUPPLIERS": "SASSINE BAKERY",
       "subcategory": "BAKERY",
       "vat": "yes",
       "stock_in_geitawi_branch": "0",
       "consumption_in_geitawi_branch": "1",
-      "stock_in_medawar_branch": "0",
+      "stock_in_medawar_branch": "10",
       "consumption_in_medawar_branch": "1",
       "branches": {
         "Geitawi": {
@@ -13161,11 +13161,11 @@
           "consumption": "1"
         },
         "Medawar": {
-          "stock": "0",
+          "stock": "10",
           "consumption": "1"
         }
       },
-      "total_stock": "0",
+      "total_stock": "10",
       "total_consumption": "2",
       "secondary_category": "",
       "secondary_subcategory": "",
@@ -13173,21 +13173,21 @@
       "new_items": "",
       "manual": "",
       "delivery_rules": "0.005",
-      "totalStock": "0",
-      "cost_ttc": "1.6650",
-      "cost_ht": "1.5000",
+      "totalStock": "10",
+      "cost_ttc": 1.554,
+      "cost_ht": 1.4,
       "cost_currency": "USD",
       "cost_vat_included": true,
       "latest_purchase_cost_doc_id": "P1780398669440",
       "latest_purchase_cost_date": "2026-06-02",
-      "costHtUsd": 1.5,
-      "cost_ht_usd": 1.5,
-      "costTtcUsd": 1.665,
+      "costHtUsd": 1.4,
+      "cost_ht_usd": 1.4,
+      "costTtcUsd": 1.554,
       "category2": "",
       "sub2": "",
       "newItems": "",
       "deliveryRules": "0.005",
-      "cost_ttc_usd": 1.665,
+      "cost_ttc_usd": 1.554,
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -13201,6 +13201,7 @@
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID21719.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID21719.jpg",
       "image_updated_at_utc": "2026-11-29T01:24:10.539574Z",
+      "supplier_cost_currency": "USD",
       "subCategory": "BAKERY"
     },
     {
@@ -24976,14 +24977,14 @@
       "linked_profile_category": "",
       "linked_profile_sub_category": "",
       "stock_in_medawar_branch": "1",
-      "stock_in_geitawi_branch": "11",
+      "stock_in_geitawi_branch": "10",
       "consumption_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "0",
-      "total_stock": "12",
+      "total_stock": "11",
       "total_consumption": "0",
       "branches": {
         "Geitawi": {
-          "stock": "11",
+          "stock": "10",
           "consumption": "0"
         },
         "Medawar": {
@@ -25005,7 +25006,7 @@
       "new_items": "x",
       "subcategory": "MASTER",
       "vat": "yes",
-      "totalStock": "12",
+      "totalStock": "11",
       "cost_ttc": 1.1174,
       "cost_currency": "USD",
       "cost_vat_included": true,
@@ -27990,6 +27991,6 @@
       "cost_vat_included": false
     }
   ],
-  "updatedAt": "2026-12-16T11:31:32.620882Z",
+  "updatedAt": "2026-12-16T11:42:46.004541Z",
   "source": "sql-relay-web"
 }
