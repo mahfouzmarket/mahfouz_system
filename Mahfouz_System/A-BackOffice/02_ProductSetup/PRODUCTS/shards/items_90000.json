@@ -1196,7 +1196,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "0.0",
       "consumption_in_medawar_branch": "0.0",
-      "total_stock": "1",
+      "total_stock": "0",
       "total_consumption": "0.0",
       "vat": "no",
       "price_lbp": "450,000",
@@ -1216,16 +1216,16 @@
           "consumption": "0.0"
         },
         "Nouna": {
-          "stock": "1",
+          "stock": "0",
           "consumption": "0"
         },
         "Firas": {
           "stock": "0"
         }
       },
-      "totalStock": "1",
+      "totalStock": "0",
       "priceLbp": 450000,
-      "stock_in_nouna_branch": "1",
+      "stock_in_nouna_branch": "0",
       "stock_in_firas_branch": "0",
       "barcode2": "",
       "secondBarcode": "",
@@ -1372,7 +1372,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "2",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "3",
+      "total_stock": "1",
       "total_consumption": "2",
       "vat": "no",
       "price_lbp": "200,000",
@@ -1392,7 +1392,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "3",
+          "stock": "1",
           "consumption": "0"
         },
         "Firas": {
@@ -1400,7 +1400,7 @@
           "consumption": "0"
         }
       },
-      "totalStock": "3",
+      "totalStock": "1",
       "barcode2": "",
       "arabic_name": "",
       "name_ar": "",
@@ -1408,7 +1408,7 @@
       "VAT": "NO",
       "non_stockable": false,
       "nonStockable": false,
-      "stock_in_nouna_branch": "3",
+      "stock_in_nouna_branch": "1",
       "secondBarcode": "",
       "description": "ECLAIR VANILLE",
       "name": "Eclair Vanille",
@@ -1433,7 +1433,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "1",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "2",
+      "total_stock": "0",
       "total_consumption": "1",
       "vat": "no",
       "price_lbp": "250,000",
@@ -1453,7 +1453,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "2",
+          "stock": "0",
           "consumption": "0"
         },
         "Firas": {
@@ -1461,7 +1461,7 @@
           "consumption": "0"
         }
       },
-      "totalStock": "2",
+      "totalStock": "0",
       "barcode2": "",
       "arabic_name": "",
       "name_ar": "",
@@ -1469,7 +1469,7 @@
       "VAT": "NO",
       "non_stockable": false,
       "nonStockable": false,
-      "stock_in_nouna_branch": "2",
+      "stock_in_nouna_branch": "0",
       "consumption_in_nouna_branch": "0",
       "stock_in_firas_branch": "0",
       "consumption_in_firas_branch": "0",
@@ -1493,7 +1493,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "-2",
       "total_consumption": "0",
       "vat": "no",
       "price_lbp": "250,000",
@@ -1513,7 +1513,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "0",
+          "stock": "-2",
           "consumption": "0"
         },
         "Firas": {
@@ -1521,8 +1521,8 @@
           "consumption": "0"
         }
       },
-      "totalStock": "0",
-      "stock_in_nouna_branch": "0",
+      "totalStock": "-2",
+      "stock_in_nouna_branch": "-2",
       "barcode2": "",
       "arabic_name": "",
       "name_ar": "",
@@ -1610,10 +1610,10 @@
       "vat": "no",
       "delivery_rules": "0.005",
       "imageURL": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID90071.jpg",
-      "stock_in_nouna_branch": "2",
+      "stock_in_nouna_branch": "1",
       "branches": {
         "Nouna": {
-          "stock": "2"
+          "stock": "1"
         },
         "Geitawi": {
           "stock": "-1"
@@ -1622,8 +1622,8 @@
           "stock": "0"
         }
       },
-      "total_stock": "1",
-      "totalStock": "1",
+      "total_stock": "0",
+      "totalStock": "0",
       "stock_in_geitawi_branch": "-1",
       "arabic_name": "",
       "name_ar": "",
@@ -1649,7 +1649,7 @@
       "stock_in_medawar_branch": "0",
       "consumption_in_geitawi_branch": "2",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "2",
+      "total_stock": "1",
       "total_consumption": "2",
       "vat": "no",
       "price_lbp": "400,000",
@@ -1669,7 +1669,7 @@
           "consumption": "0"
         },
         "Nouna": {
-          "stock": "2",
+          "stock": "1",
           "consumption": "0"
         },
         "Firas": {
@@ -1677,8 +1677,8 @@
           "consumption": "0"
         }
       },
-      "totalStock": "2",
-      "stock_in_nouna_branch": "2",
+      "totalStock": "1",
+      "stock_in_nouna_branch": "1",
       "barcode2": "",
       "secondBarcode": "",
       "description": "STRAWBERRY MOUSSE SLICE",
@@ -8163,6 +8163,6 @@
       "subCategory": "EASTER"
     }
   ],
-  "updatedAt": "2026-12-27T12:08:15.796501Z",
+  "updatedAt": "2026-12-27T12:28:08.174348Z",
   "source": "sql-relay-web"
 }
