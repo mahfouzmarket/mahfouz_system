@@ -1479,11 +1479,11 @@
       "category": "BEVERAGES",
       "sub_category": "juice",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "-1",
       "consumption_in_geitawi_branch": "16",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "16",
       "VAT": "YES",
       "price_lbp": "110,000",
@@ -1494,7 +1494,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "16"
         },
         "Medawar": {
@@ -1507,7 +1507,7 @@
       "vat": "yes",
       "barcode2": "5283024600073",
       "barcodes": "",
-      "totalStock": "0",
+      "totalStock": "-1",
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -2279,9 +2279,9 @@
       "offers": "0",
       "stock_in_geitawi_branch": "10",
       "consumption_in_geitawi_branch": "0",
-      "stock_in_medawar_branch": "2",
+      "stock_in_medawar_branch": "1",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "12",
+      "total_stock": "11",
       "total_consumption": "0",
       "VAT": "YES",
       "price_lbp": "500,000",
@@ -2299,7 +2299,7 @@
           "consumption": "0"
         },
         "Medawar": {
-          "stock": "2",
+          "stock": "1",
           "consumption": "0"
         }
       },
@@ -2316,7 +2316,7 @@
       "imageUrl": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID13171.jpg",
       "IMAGE": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID13171.jpg",
       "image_updated_at_utc": "2026-11-29T01:26:11.521917Z",
-      "totalStock": "12",
+      "totalStock": "11",
       "subCategory": "DAIRY PRODUCTS"
     },
     {
@@ -2498,11 +2498,11 @@
       "category": "HOME USAGE",
       "sub_category": "TISSUES & TOILET PAPER",
       "offers": "0",
-      "stock_in_geitawi_branch": "59",
+      "stock_in_geitawi_branch": "58",
       "consumption_in_geitawi_branch": "179",
       "stock_in_medawar_branch": "145",
       "consumption_in_medawar_branch": "223",
-      "total_stock": "204",
+      "total_stock": "203",
       "total_consumption": "402",
       "VAT": "YES",
       "price_lbp": "60,000",
@@ -2513,7 +2513,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "59",
+          "stock": "58",
           "consumption": "179"
         },
         "Medawar": {
@@ -2526,7 +2526,7 @@
       "vat": "yes",
       "barcode2": "5287000669092",
       "barcodes": "",
-      "totalStock": "204",
+      "totalStock": "203",
       "arabic_name": "",
       "name_ar": "",
       "description_ar": "",
@@ -6637,6 +6637,6 @@
       "sub": "SOUP"
     }
   ],
-  "updatedAt": "2026-12-31T15:09:17.093677Z",
+  "updatedAt": "2026-12-31T15:25:21.146783Z",
   "source": "sql-relay-web"
 }
