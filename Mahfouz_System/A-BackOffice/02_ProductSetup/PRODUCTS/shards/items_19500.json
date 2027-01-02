@@ -2833,11 +2833,11 @@
       "category": "FOOD",
       "sub_category": "YOGURT",
       "offers": "0",
-      "stock_in_geitawi_branch": "0",
+      "stock_in_geitawi_branch": "-1",
       "consumption_in_geitawi_branch": "0",
       "stock_in_medawar_branch": "0",
       "consumption_in_medawar_branch": "0",
-      "total_stock": "0",
+      "total_stock": "-1",
       "total_consumption": "0",
       "VAT": "NO",
       "price_lbp": "100,000",
@@ -2848,7 +2848,7 @@
       "delivery_rules": "0.005",
       "branches": {
         "Geitawi": {
-          "stock": "0",
+          "stock": "-1",
           "consumption": "0"
         },
         "Medawar": {
@@ -2859,9 +2859,9 @@
       "name": "LA BERGERE YAOURT FRAISE 250 ML",
       "subcategory": "YOGURT",
       "vat": "no",
+      "totalStock": "-1",
       "subCategory": "YOGURT",
-      "sub": "YOGURT",
-      "totalStock": "0"
+      "sub": "YOGURT"
     },
     {
       "id": "19605",
@@ -14075,6 +14075,6 @@
       "totalStock": "0"
     }
   ],
-  "updatedAt": "2027-01-02T18:06:00.670314Z",
+  "updatedAt": "2027-01-02T18:17:41.082696Z",
   "source": "sql-relay-web"
 }
